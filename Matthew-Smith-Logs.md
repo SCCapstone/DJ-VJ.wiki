@@ -2,6 +2,7 @@
 * met with team
 * created team name
 * decided on meeting times 
+* discussed general backgrounds of each team member
 * discussed project overview - audio input options, basic logic (based on audio, do this video effect), determined need more info about what video manipulation is desired. 
 * created trello board with specific ideas for issues (link needed) 
 * became team captain
