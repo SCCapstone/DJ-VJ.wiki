@@ -6,5 +6,5 @@
 * Discussed project overview
 * Became team captain
 * Elected client correspondent 
-* Briefly read over C audio library C audio library aubio docs - www.aubio.org
+* Briefly read over  aubio docs - www.aubio.org, C audio library
 
