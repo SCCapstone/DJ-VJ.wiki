@@ -11,7 +11,7 @@
 * added initial commit to repo (README and gitignore)
 * created basic wiki sttructure
 * briefly read over  aubio docs - www.aubio.org, C audio library
-* may use python, audio has python interface. 
+* may use python, aubio has python interface. 
 
 ## 2 September 2018 (26 Aug - 2 Sept)
 * watched welcome lecture
