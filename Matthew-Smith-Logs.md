@@ -1,4 +1,4 @@
-## 9 September 2018
+## 9 September 2018 (Sept. 2nd - Sept. 9th log)
 * met with team
 * created team name
 * decided on meeting times 
