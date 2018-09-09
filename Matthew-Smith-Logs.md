@@ -1,4 +1,4 @@
-## 9 September 2018 (Sept. 2nd - Sept. 9th)
+## 9 September 2018 (3 Sept - 9 Sept)
 * met with team
 * created team name
 * decided on meeting times 
@@ -13,3 +13,9 @@
 * briefly read over  aubio docs - www.aubio.org, C audio library
 * may use python, audio has python interface. 
 
+## 2 September 2018 (26 Aug - 2 Sept)
+* watched welcome lecture
+* watched teamwork lecture
+* reviewed client projects
+* submitted github username
+* submitted client project preferences
