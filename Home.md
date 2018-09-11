@@ -11,3 +11,4 @@ Welcome to the DJ-VJ wiki!
 
 ### [Persona 1](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-1)
 ### [Persona 2](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-2)
+### [Persona 3](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-3)
