@@ -7,7 +7,7 @@ Welcome to the DJ-VJ wiki!
 * [Lothrop Richards](https://github.com/SCCapstone/DJ-VJ/wiki/Lothrop-Richards)
 * [Joseph Martin](https://github.com/SCCapstone/DJ-VJ/wiki/Joseph-Martin-Log)
 
-## [Project Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
+## [Project Description (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
 
 ### [Persona 1 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-1)
 ### [Persona 2 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-2)
