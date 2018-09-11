@@ -6,3 +6,5 @@ Welcome to the DJ-VJ wiki!
 * [Michael Dyar](https://github.com/SCCapstone/DJ-VJ/wiki/Michael-Dyar-Logs)
 * [Lothrop Richards](https://github.com/SCCapstone/DJ-VJ/wiki/Lothrop-Richards)
 * [Joseph Martin](https://github.com/SCCapstone/DJ-VJ/wiki/Joseph-Martin-Log)
+
+## [Project Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
