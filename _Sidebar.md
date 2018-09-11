@@ -1,4 +1,0 @@
-### Home
-### Description
-### Logs
-### Personas
