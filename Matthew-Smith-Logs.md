@@ -1,3 +1,6 @@
+## 16 September 2018 (10 Sept - 16 Sept)
+* set up pages for Milestone 4
+
 ## 9 September 2018 (3 Sept - 9 Sept)
 * met with team
 * created team name
