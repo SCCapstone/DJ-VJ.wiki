@@ -1,0 +1,1 @@
+// Each Persona must have a name, photo, and personal history.
