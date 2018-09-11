@@ -9,6 +9,6 @@ Welcome to the DJ-VJ wiki!
 
 ## [Project Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
 
-### [Persona 1](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-1)
-### [Persona 2](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-2)
-### [Persona 3](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-3)
+### [Persona 1 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-1)
+### [Persona 2 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-2)
+### [Persona 3 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-3)
