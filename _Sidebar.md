@@ -1,4 +1,4 @@
-#### [https://github.com/SCCapstone/DJ-VJ/wiki](Home)
+#### [Home](https://github.com/SCCapstone/DJ-VJ/wiki)
 * [Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
 #### Personas
 * VJ
