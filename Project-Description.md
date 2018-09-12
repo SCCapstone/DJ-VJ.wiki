@@ -1,3 +1,3 @@
 DJ-VJ's will be an easy to use video jockey software that displays video based on an audio input. The software will have the ability to "plug and play", as well as have the ability to take in custom configurations. The software's video jockeying abilities will include (INSERT VIDEO JOCKEYING TERMS HERE) based on (INSERT MUSICAL INPUT TERMS HERE). This project will be designed to operate on a Raspberry Pi or a small, portable computer.
 
-###Contact
+### Contact
