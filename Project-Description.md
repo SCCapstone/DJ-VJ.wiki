@@ -2,4 +2,4 @@ DJ-VJ will be an easy to use video jockey software that displays HD video based 
 
 ### Contact
 Simon Tarr, Associate Professor, School of Visual Arts and Design
-tarr@mailbox.sc.edu
+email: tarr@mailbox.sc.edu
