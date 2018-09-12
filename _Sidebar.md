@@ -1,10 +1,10 @@
-### Home
+#### [https://github.com/SCCapstone/DJ-VJ/wiki](Home)
 * [Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
-### Personas
+#### Personas
 * VJ
 * [Linda Timmons - Nightclub Owner](https://github.com/SCCapstone/DJ-VJ/wiki/Persona---Linda-Timmons,-Nightclub-Owner)
 * General User
-### Logs
+#### Logs
 * [Abby Holdeman](https://github.com/SCCapstone/DJ-VJ/wiki/Abby-Holdeman-Logs)
 * [Joseph Martin](https://github.com/SCCapstone/DJ-VJ/wiki/Joseph-Martin-Log)
 * [Lothrop Richards](https://github.com/SCCapstone/DJ-VJ/wiki/Lothrop-Richards)
