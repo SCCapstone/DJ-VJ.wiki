@@ -1,5 +1,8 @@
 ## 16 September 2018 (10 Sept - 16 Sept)
 * set up pages for Milestone 4
+* started project description
+* coordinated tasks for team for milestone 4
+* corresponded with professor about questions from the team
 
 ## 9 September 2018 (3 Sept - 9 Sept)
 * met with team
