@@ -1,5 +1,5 @@
 David is a 20 year old Junior at Florida State University. David is a criminal justice major at Florida State and is a member of Phi Kapa Tau
-![](https://www.google.com/search?rlz=1C1CHBF_enUS706US706&biw=1440&bih=855&tbm=isch&sa=1&ei=UWadW9KHGefH_QbWio3wCg&q=Male+Student+at+Florida+State&oq=Male+Student+at+Florida+State&gs_l=img.3...23800.26535..29190...0.0..0.93.477.7......1....1..gws-wiz-img.......35i39.snVSQo2ds1Q#imgrc=rE42woMSO34j4M:)
+![](https://amp.businessinsider.com/images/52e2c8bf69bedde37ef141c6-750-563.jpg)
 # Background:
 David was born and raised in Ocala Florida by his two Florida State Alum parents, where he grew up a Florida State fan. David attended West Port High School and finished in the top 25 of his senior class. He was accepted to his dream school and has maintained a 3.3 GPA at Florida State.  David is also the event coordinator for his fraternity. He plans events for his fraternity like functions and formals. His brothers wanted him to add some more entertainment and visuals at their next couple of functions too make it more fun for everyone. David also likes the idea and wants to implement it into future functions.
 # Computing Skills:
