@@ -1,6 +1,7 @@
 Russell Saltzamn is a 35 year old video jockey from Bronx, New York, that offers his service in visuals within the music entertainment industry. Saltzman created multiple eye catching music videos that have appeared on the United States Top 100 chart.
 
-![](http://www.lequzhai.com/data/out/7/478913.jpg)
+![]
+(http://www.lequzhai.com/data/out/7/478913.jpg)
 
 ### Background:
 Living in New York City, Saltzman was attracted to the underground music scene at a young age. From advertising to performing, Saltzman wish to give a source of entertainment to others. After graduating St. Catherine Academy, Saltzman produced music and won many awards to acknowledge his success. The key towards Saltzman success does not go just to his music, but the artistic videos he relates with his music. Many other artists within his realm looks at Russell as a visual influencer when it comes to showing new ways of displaying music. 
