@@ -1,8 +1,10 @@
 ## 16 September 2018 (10 Sept - 16 Sept)
-* set up pages for Milestone 4
+* set up wiki pages for Milestone 4
 * completed project description
 * coordinated tasks for team for milestone 4
 * corresponded with professor about questions from the team
+* worked with teammates to decide on information for milestone 4 tasks
+* reviewed all milestone 4 work
 * formatted home page to align with sidebar
 
 ## 9 September 2018 (3 Sept - 9 Sept)
