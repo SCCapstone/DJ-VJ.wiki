@@ -10,5 +10,3 @@ Welcome to the DJ-VJ wiki!
 ## [Project Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
 
 ### [Persona Linda-Timmons, Nightclub-Owner](https://github.com/SCCapstone/DJ-VJ/wiki/Persona---Linda-Timmons,-Nightclub-Owner)
-### [Persona 2 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-2)
-### [Persona 3 (TODO)](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-3)
