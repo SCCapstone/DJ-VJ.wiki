@@ -6,7 +6,7 @@
 * worked with teammates to decide on information for milestone 4 tasks
 * reviewed all milestone 4 work
 * formatted home page to align with sidebar
-* started learning Python - www.docs.python.org/3/
+* started learning Python - docs.python.org
 
 ## 9 September 2018 (3 Sept - 9 Sept)
 * met with team
