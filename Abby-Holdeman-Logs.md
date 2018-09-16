@@ -1,4 +1,6 @@
-### September 9th, 2018
+### September 10th - September 16th, 2018
+This week, I began work for Milestone 4. I created the persona for Linda Timmons, and helped other team members figure out how to create their personas. I also edited the project description page to add more detail, and formatted the DJ-VJ github wiki sidebar so that it was easier to navigate. Finally, I began to read the documentation for aubio, a library that extracts musical meaning from audio signals, in order to determine it's feasibility for use in our project. 
+### September 3rd - September 9th, 2018
 After deciding on a meeting time, our team met on Friday to introduce ourselves, determine basic team roles, and come up with a team name. I submitted the meeting times with Vidal that worked best for us, and our chosen team name, DJ-VJ. I updated the GitHub repo with the milestones for the Fall 2018 semester. I also created a list of requirements based on the basic proposal that Simon Tarr submitted, in hopes that we could add onto it after meeting with him, and use that list to help us determine what features our finished product would have.
-### September 2nd, 2018
+### August 27th - September 2nd, 2018
 This week, I read through the project proposals, picked my top 5, and submitted my request for which projects I wanted to work on. On Saturday, we were assigned our groups, and I reached out to the DJ-VJ team through email so that we could introduce ourselves.
