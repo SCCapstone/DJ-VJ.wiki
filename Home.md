@@ -2,9 +2,10 @@ Welcome to the DJ-VJ wiki!
 
 ## [Project Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
 
-### [Persona Linda Timmons, Nightclub Owner](https://github.com/SCCapstone/DJ-VJ/wiki/Persona---Linda-Timmons,-Nightclub-Owner)
-### [Persona Russell Saltzman, Video Jockey](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-Russell-Saltzman-,-Video-Jockey)
-### [Persona David Grant, Student at Florida State University](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-David-Grant,-Student-at-Florida-State-University)
+## Personas
+* [Persona Linda Timmons, Nightclub Owner](https://github.com/SCCapstone/DJ-VJ/wiki/Persona---Linda-Timmons,-Nightclub-Owner)
+* [Persona Russell Saltzman, Video Jockey](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-Russell-Saltzman-,-Video-Jockey)
+* [Persona David Grant, Student at Florida State University](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-David-Grant,-Student-at-Florida-State-University)
 
 ## Logs
 * [Matthew Smith](https://github.com/SCCapstone/DJ-VJ/wiki/Matthew-Smith-Logs)
