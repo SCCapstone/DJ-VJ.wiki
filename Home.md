@@ -8,8 +8,8 @@ Welcome to the DJ-VJ wiki!
 * [Persona David Grant, Student at Florida State University](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-David-Grant,-Student-at-Florida-State-University)
 
 ## Logs
-* [Matthew Smith](https://github.com/SCCapstone/DJ-VJ/wiki/Matthew-Smith-Logs)
 * [Abby Holdeman](https://github.com/SCCapstone/DJ-VJ/wiki/Abby-Holdeman-Logs)
-* [Michael Dyar](https://github.com/SCCapstone/DJ-VJ/wiki/Michael-Dyar-Logs)
-* [Lothrop Richards](https://github.com/SCCapstone/DJ-VJ/wiki/Lothrop-Richards)
 * [Joseph Martin](https://github.com/SCCapstone/DJ-VJ/wiki/Joseph-Martin-Log)
+* [Lothrop Richards](https://github.com/SCCapstone/DJ-VJ/wiki/Lothrop-Richards)
+* [Matthew Smith](https://github.com/SCCapstone/DJ-VJ/wiki/Matthew-Smith-Logs)
+* [Michael Dyar](https://github.com/SCCapstone/DJ-VJ/wiki/Michael-Dyar-Logs)
