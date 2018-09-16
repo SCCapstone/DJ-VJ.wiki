@@ -1,5 +1,6 @@
 ## 16 September 2018 (10 Sept - 16 Sept)
 * set up wiki pages for Milestone 4
+* watched design process lecture
 * completed project description
 * coordinated tasks for team for milestone 4
 * corresponded with professor about questions from the team
