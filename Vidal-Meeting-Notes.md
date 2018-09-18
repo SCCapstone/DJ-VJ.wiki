@@ -1,3 +1,17 @@
+### Sep 18, 2018
+Did not atttend:
+- Joseph Martin [@jcm5](https://github.com/jcm5)
+
+Client is Simor Tarr.
+
+Looking into [aubio, a library for audio labeling](https://aubio.org/). 
+
+Will build a Python desktop app, that runs on Linux. Use virtualbox to test on a Linux vm.  
+
+For next meeting:
+- Meet client, figure out UI, figure out functionality
+- Look into video display with Python
+
 # Members
 
 - Joseph Martin [@jcm5](https://github.com/jcm5)
