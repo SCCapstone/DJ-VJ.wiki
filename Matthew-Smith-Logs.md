@@ -1,3 +1,7 @@
+## 23 September 2018 (17 Sept - 23 Sept)
+* installed PyCharm
+* made rough designs
+
 ## 16 September 2018 (10 Sept - 16 Sept)
 * set up wiki pages for Milestone 4
 * watched design process lecture
