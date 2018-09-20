@@ -1,3 +1,7 @@
+# 16 September 2018 (10th Sept - 16th Sept)
+*//TODO
+
+
 # 9 September 2018 (3 Sept - 9 Sept)
 * Exchanged information with team members
 * Established meeting times with team members
