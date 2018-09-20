@@ -1,6 +1,13 @@
-# 16 September 2018 (10th Sept - 16th Sept)
-* //TODO
+# 23 September 2018 (17th Sept - 23rd Sept)
+* Met with team to plan and divide work for module 5
+* Designed a rough Splash Screen for the project
 
+# 16 September 2018 (10th Sept - 16th Sept)
+* Contacted client to set up meeting
+* Created Slack site to correspond with client
+* Researched google APIs and other tools
+* Created an HTML page to brush up on the language
+* Explored new mediums by creating a chrome extension
 
 # 9 September 2018 (3 Sept - 9 Sept)
 * Exchanged information with team members
