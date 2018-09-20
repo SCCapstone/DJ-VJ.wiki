@@ -1,4 +1,5 @@
 ## 23 September 2018 (17 Sept - 23 Sept)
+* got JetBrains education license
 * installed PyCharm
 * made rough designs
 
