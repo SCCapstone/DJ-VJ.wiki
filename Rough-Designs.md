@@ -1,7 +1,7 @@
 Screens - 
 ## "Splash Screen" (Home) - Joe
 ![Splash Screen](https://user-images.githubusercontent.com/42659795/45934032-f6eb0680-bf65-11e8-8554-44f63a167f08.png)
-    - welcome to DJ VJ
+    - rough design of what will appear as a splash screen when the program is opened.
 ## "Load Show/Create Show" 
 ![Welcome Screen (Load Show/Create Show)](https://user-images.githubusercontent.com/12420311/45853788-38d13e00-bd15-11e8-9b81-10770649a123.JPG)
 This screen will load immediately after the splash screen. It will give users three options, either to create their own VJ show by clicking "Create Show", play music and use the default settings for the show by clicking "Use Default Show", or load a previously created show by clicking "Load Show".
@@ -12,10 +12,10 @@ This is the alternate design for the "Create Show" screen. It's design is simila
 
 4. "Choose the Display" - Omari
     - either Full Screen video or video with audio waveform underneath (groovy)
-# "Full Screen" Screen - Michael
+5. "Full Screen" Screen - Michael
     - Here's a video!
 ![](https://user-images.githubusercontent.com/33046925/45933847-acb45600-bf62-11e8-9f08-d1e64559c2a3.jpg)
 This is the full screen mode in the editor where you can watch what your video will look like to the audio being inputted.
-# Video/Audio waveform - Michael
+6. Video/Audio waveform - Michael
 ![](https://user-images.githubusercontent.com/33046925/45933841-a0c89400-bf62-11e8-8445-524b3d3feeaa.jpg)
 This is the waveform editor mode where you have a windowed view of your video in the middle right side of the screen. Below that is the waveform view of the audio input. With the buttons on the side, you can control where you are in the video and audio. You can also focus on certain parts of the audio with the zoom features.  The middle left hand side shows all of the audio that you inputted into this work station with the length of the audio next to it, along with the sample rate right next to that. Then above that, you have standard controls and options like save, import, open, etc.  
