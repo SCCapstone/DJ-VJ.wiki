@@ -6,7 +6,7 @@ Screens -
 ![Welcome Screen (Load Show/Create Show)](https://user-images.githubusercontent.com/12420311/45853788-38d13e00-bd15-11e8-9b81-10770649a123.JPG)
 This screen will load immediately after the splash screen. It will give users three options, either to create their own VJ show by clicking "Create Show", play music and use the default settings for the show by clicking "Use Default Show", or load a previously created show by clicking "Load Show".
 ## "Create Show" (this has two designs) - Matt/Abby
-![Create Show Screen](https://user-images.githubusercontent.com/38513513/45934052-51846280-bf66-11e8-8bca-3b1b8b3adf0b.jpg)
+![Create Show Screen](https://user-images.githubusercontent.com/38513513/45934103-8218cc00-bf67-11e8-9638-f4fbe4913927.jpg)
 This is the design for the "Create Show" screen. 
 
 
