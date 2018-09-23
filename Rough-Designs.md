@@ -1,6 +1,6 @@
 Screens - 
 ## "Splash Screen" (Home) - Joe
-https://user-images.githubusercontent.com/42659795/45934032-f6eb0680-bf65-11e8-8554-44f63a167f08.png
+(https://user-images.githubusercontent.com/42659795/45934032-f6eb0680-bf65-11e8-8554-44f63a167f08.png)
     - welcome to DJ VJ
 ## "Load Show/Create Show" 
 ![Welcome Screen (Load Show/Create Show)](https://user-images.githubusercontent.com/12420311/45853788-38d13e00-bd15-11e8-9b81-10770649a123.JPG)
