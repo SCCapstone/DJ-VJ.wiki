@@ -10,7 +10,7 @@ This screen will load immediately after the splash screen. It will give users th
 This is the design for the "Create Show" screen. This screen is made up of four primary sections: Modules, Videos, Configurations, and System.
 
 ### Modules
-The Modules section is used as the primary section for creating the show. Each module within the Module section represents an event that can be triggered during a show. The user creates a module by pressing the "+" symbol found in the top right of the "Modules" section. Each module contains three options: Video Clip, Effects, and Parameters. 
+The Modules section is used as the primary section for creating the show. Each module within the Module section represents an event that can be triggered during a show. The user creates a module by pressing the "+" symbol found in the top right of the "Modules" section. The Modules section also features a scroll bar that enables the user to scroll to more modules in the amount of modules fills up what will fit within the section. Each module contains three options: Video Clip, Effects, and Parameters. 
 #### -Parameters
 Parameters is the only options that is required to be populated, as it is used to define under what audio parameters that module should be called. The user populates this option by choosing from DJ-VJ's built in parameters. For example, BPM, amplitude, time, important (gives precedence over all other parameters), etc.
 #### -Video Clip
