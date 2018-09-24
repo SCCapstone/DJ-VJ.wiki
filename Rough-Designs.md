@@ -23,9 +23,12 @@ The Videos sections is used as a list of the video clips that are available to t
 The Configurations section is used to define the technical configurations for the show, such as the audio input, the video output, and the video display quality. It also displays the "Start Show" and "Save" buttons. The "Start Show button allows the use to start the show and will take the user to the "Choose Display" screen. The "Save" button allows the user to save the created show to the computer
 ### System
 The System section is the standard systems bar that houses the "File", "Edit", "View", "Help", etc buttons/menus. These menus will allow the user to utilize standard system functions, such as save and undo. 
-    
+
+## "Create Show" Alt Design
+
+    - "building blocks" ie, IF bpm > 50, show these video clips and have these effects, etc    
 ![Create Show Screen, Alt Design](https://user-images.githubusercontent.com/12420311/45854110-44256900-bd17-11e8-87f1-1d8d66743d73.JPG)
-    - "building blocks" ie, IF bpm > 50, show these video clips and have these effects, etc
+
 This is the alternate design for the "Create Show" screen. It's design is similar to the Scratch programming tutorial, using building blocks to allow users to easily and efficiently build their own VJ shows. Users will drag one of the blocks from the left side of the screen into the middle of the screen, signaling that they want to use this measure in their show. They will be able to change the values in the blocks, for example, "if beat = 100" instead of "if beat > 50" which is shown in the design. After choosing the first block, users can choose to display or randomize a video effect, video clip, or play a sound. Users can import these clips or sounds using the "Add Clips" button above the bottom display. They can continue adding blocks until they are satisfied with their show, in which case they can save their work using the save button.
 
 4. "Choose the Display" - Omari
