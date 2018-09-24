@@ -1,3 +1,5 @@
+### September 17th - September 23rd, 2018
+This week, I created some rough sketches to bring to our group meeting so we could decide what we wanted the screens of our app to look like. Once we talked about them during the group meeting, I made the "Load Show/Create Show Options" screen design, as well as the alt design for the "Create Show" screen.
 ### September 10th - September 16th, 2018
 This week, I began work for Milestone 4. I created the persona for Linda Timmons, and helped other team members figure out how to create their personas. I also edited the project description page to add more detail, and formatted the DJ-VJ github wiki sidebar so that it was easier to navigate. Finally, I began to read the documentation for aubio, a library that extracts musical meaning from audio signals, in order to determine it's feasibility for use in our project. 
 ### September 3rd - September 9th, 2018
