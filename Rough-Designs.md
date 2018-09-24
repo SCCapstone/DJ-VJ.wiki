@@ -32,7 +32,7 @@ This is the alternate design for the "Create Show" screen. It's design is simila
 
 4. ## "Choose the Display" - Omari
 ![](https://user-images.githubusercontent.com/32934367/45934799-25221380-bf71-11e8-8954-5e0216ae1a2b.png)
-    - either Full Screen video or video with audio waveform underneath (groovy)
+    This interface of the app will will prompt users to choose between playing a video cinematic or waveform base visual. On the upper left corner of the concept that shows an arrow pointing left, will allow users to visit to previous page. the gear that is seen on the upper right corner of the photo will allow users to display settings. The two main prompts in the middle are for the users to choose between cinematic or waveform visual presentation. 
 ## "Full Screen" Screen - Michael
     - Here's a video!
 ![](https://user-images.githubusercontent.com/33046925/45933847-acb45600-bf62-11e8-9f08-d1e64559c2a3.jpg)
