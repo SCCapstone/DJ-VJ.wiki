@@ -11,11 +11,11 @@ This is the design for the "Create Show" screen. This screen is made up of four 
 ### Modules
 The Modules section is used as the primary section for creating the show. Each module within the Module section represents an event that can be triggered during a show. The user creates a module by pressing the "+" symbol found in the top right of the "Modules" section. The Modules section also features a scroll bar that enables the user to scroll to more modules in the amount of modules fills up what will fit within the section. Each module contains three options: Video Clip, Effects, and Parameters. 
 #### -Parameters
-Parameters is the only options that is required to be populated, as it is used to define under what audio parameters that module should be called. The user populates this option by choosing from DJ-VJ's built in parameters after pressing the "add..." button. For example, BPM, amplitude, time, important (gives precedence over all other parameters), etc.
+Parameters is the only options that is required to be populated, as it is used to define under what audio parameters that module should be called. The user populates this option by choosing from DJ-VJ's built in parameters after pressing the "add..." button. Example parameters include BPM, amplitude, time, important (gives precedence over all other parameters), etc.
 #### -Video Clip
 Video Clip is an optional option that allows the user to project a video clip to the screen when that module is called. The user populates this option by dragging and dropping a video clip from the Videos section. 
 #### -Effects
-Effects is an optional option that allows the user to project a video effect onto whatever video clip is currently being projected. The user populates this option by choosing from DJ-VJ's built in effects after pressing the "add..." button. For example, strobe, swirl, tint, etc.
+Effects is an optional option that allows the user to project a video effect onto whatever video clip is currently being projected. The user populates this option by choosing from DJ-VJ's built in effects after pressing the "add..." button. Example effects include strobe, swirl, tint, etc.
 ### Videos
 The Videos sections is used as a list of the video clips that are available to the user. It features a "default" section that displays DJ-VJ's built in video clips, as well as an "imported" section that displays the video clips that the user has imported into DJ-VJ. Each clip in the Videos section also features a small thumbnail to the right of its name that represents a small preview of the video clip. The user can import video clips by pressing the "+" symbol in the top right of the "imported" section.
 ### Configurations
