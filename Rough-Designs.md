@@ -1,5 +1,5 @@
 ## "Splash Screen" (Home) - Joe
-![Splash Screen](https://user-images.githubusercontent.com/42659795/45934032-f6eb0680-bf65-11e8-8554-44f63a167f08.png)
+![Splash Screen](https://user-images.githubusercontent.com/42659795/45934795-1cc9d880-bf71-11e8-822b-d896ac2414b5.png)
     - rough design of what will appear as a splash screen when the program is opened.
 ## "Load Show/Create Show" 
 ![Welcome Screen (Load Show/Create Show)](https://user-images.githubusercontent.com/12420311/45853788-38d13e00-bd15-11e8-9b81-10770649a123.JPG)
