@@ -15,7 +15,7 @@ Video Clip is an optional option that allows the user to project a video clip to
 #### -Effects
 Effects is an optional option that allows the user to project a video effect onto whatever video clip is currently being projected. The user populates this option by choosing from DJ-VJ's built in effects after pressing the "add..." button. Example effects include strobe, swirl, tint, etc.
 #### -Parameters
-Parameters is the only options that is required to be populated, as it is used to define under what audio parameters that module should be called. The user populates this option by choosing from DJ-VJ's built in parameters after pressing the "add..." button. Example parameters include BPM, amplitude, time, important (gives precedence over all other parameters), etc.
+Parameters is the only option that is required to be populated, as it is used to define under what audio parameters that module should be called. The user populates this option by choosing from DJ-VJ's built in parameters after pressing the "add..." button. Example parameters include BPM, amplitude, time, important (gives precedence over all other parameters), etc.
 ### Videos
 The Videos sections is used as a list of the video clips that are available to the user. It features a "default" section that displays DJ-VJ's built in video clips, as well as an "imported" section that displays the video clips that the user has imported into DJ-VJ. Each clip in the Videos section also features a small thumbnail to the right of its name that represents a small preview of the video clip. The user can import video clips by pressing the "+" symbol in the top right of the "imported" section.
 ### Configurations
