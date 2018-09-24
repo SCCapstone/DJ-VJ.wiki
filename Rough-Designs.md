@@ -34,6 +34,6 @@ This is the alternate design for the "Create Show" screen. It's design is simila
 ## "Full Screen" Screen
 ![](https://user-images.githubusercontent.com/33046925/45933847-acb45600-bf62-11e8-9f08-d1e64559c2a3.jpg)
 This is the full screen mode in the editor where you can watch what your video will look like to the audio being inputted.
-## "Video/Audio waveform" - Michael
+## "Video/Audio waveform"
 ![](https://user-images.githubusercontent.com/33046925/45933841-a0c89400-bf62-11e8-8445-524b3d3feeaa.jpg)
 This is the waveform editor mode where you have a windowed view of your video in the middle right side of the screen. Below that is the waveform view of the audio input. With the buttons on the side, you can control where you are in the video and audio. You can also focus on certain parts of the audio with the zoom features.  The middle left hand side shows all of the audio that you inputted into this work station with the length of the audio next to it, along with the sample rate right next to that. Then above that, you have standard controls and options like save, import, open, etc.  
