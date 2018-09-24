@@ -30,7 +30,7 @@ The System section is the standard systems bar that houses the "File", "Edit", "
 
 This is the alternate design for the "Create Show" screen. It's design is similar to the Scratch programming tutorial, using building blocks to allow users to easily and efficiently build their own VJ shows. Users will drag one of the blocks from the left side of the screen into the middle of the screen, signaling that they want to use this measure in their show. They will be able to change the values in the blocks, for example, "if beat = 100" instead of "if beat > 50" which is shown in the design. After choosing the first block, users can choose to display or randomize a video effect, video clip, or play a sound. Users can import these clips or sounds using the "Add Clips" button above the bottom display. They can continue adding blocks until they are satisfied with their show, in which case they can save their work using the save button.
 
-4. "Choose the Display" - Omari
+4. ## "Choose the Display" - Omari
     - either Full Screen video or video with audio waveform underneath (groovy)
 ## "Full Screen" Screen - Michael
     - Here's a video!
