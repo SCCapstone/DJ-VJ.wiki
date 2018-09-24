@@ -7,7 +7,22 @@ Screens -
 This screen will load immediately after the splash screen. It will give users three options, either to create their own VJ show by clicking "Create Show", play music and use the default settings for the show by clicking "Use Default Show", or load a previously created show by clicking "Load Show".
 ## "Create Show" (this has two designs) - Matt/Abby
 ![Create Show Screen](https://user-images.githubusercontent.com/38513513/45934103-8218cc00-bf67-11e8-9638-f4fbe4913927.jpg)
-This is the design for the "Create Show" screen. 
+This is the design for the "Create Show" screen. This screen is made up of four primary sections: Modules, Videos, Configurations, and System.
+
+### Modules
+The Modules section is used as the primary section for creating the show. Each module within the Module section represents an event that can be triggered during a show. The user creates a module by pressing the "+" symbol found in the top right of the "Modules" section. Each module contains three options: Video Clip, Effects, and Parameters. 
+#### Parameters
+Parameters is the only options that is required to be populated, as it is used to define under what audio parameters that module should be called. The user populates this option by choosing from DJ-VJ's built in parameters. For example, BPM, amplitude, time, important (gives precedence over all other parameters), etc.
+#### Video Clip
+Video Clip is an optional option that allows the user to project a video clip to the screen when that module is called. The user populates this option by dragging and dropping a video clip from the Videos section. 
+#### Effects
+Effects is an optional option that allows the user to project a video effect onto whatever video clip is currently being projected. The user populates this option by choosing from DJ-VJ's built in effects. For example, strobe, swirl, tint, etc.
+### Videos
+The Videos sections is used as a list of the video clips that are available to the user. It features a "default" section that displays DJ-VJ's built in video clips, as well as an "imported" section that displays the video clips that the user has imported into DJ-VJ. The user can import video clips by pressing the "+" symbol in the top right of the "imported" section.
+### Configurations
+The Configurations section is used to define the technical configurations for the show, such as the audio input, the video output, and the video display quality. It also displays the "Start Show" button that allows the use to start the show and the "Save" button that allows the user to save the created show.
+### System
+The System section is the standard systems bar that houses the "File", "Edit", "View", "Help", etc buttons/menus. These menus will allow the user to utilize standard system functions, such as save and undo. 
 
 
     - "building blocks" ie, IF bpm > 50, show these video clips and have these effects, etc
