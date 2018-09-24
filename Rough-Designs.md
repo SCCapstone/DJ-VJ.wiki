@@ -1,4 +1,3 @@
-Screens - 
 ## "Splash Screen" (Home) - Joe
 ![Splash Screen](https://user-images.githubusercontent.com/42659795/45934032-f6eb0680-bf65-11e8-8554-44f63a167f08.png)
     - rough design of what will appear as a splash screen when the program is opened.
