@@ -5,6 +5,7 @@
 * got JetBrains education license
 * installed PyCharm
 * made rough designs drafts
+* met with team to discuss rough designs
 * made rough design for "Create Show"
 
 ## 16 September 2018 (10 Sept - 16 Sept)
