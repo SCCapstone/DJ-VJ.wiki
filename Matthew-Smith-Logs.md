@@ -1,7 +1,11 @@
+## 30 Septmeber 2018 (24 Sept - 30 Sept)
+* experimented with draw.io
+
 ## 23 September 2018 (17 Sept - 23 Sept)
 * got JetBrains education license
 * installed PyCharm
-* made rough designs
+* made rough designs drafts
+* made rough design for "Create Show"
 
 ## 16 September 2018 (10 Sept - 16 Sept)
 * set up wiki pages for Milestone 4
