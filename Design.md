@@ -6,7 +6,8 @@
 This screen will load immediately after the splash screen. It will give users three options, either to create their own VJ show by clicking "Create Show", play music and use the default settings for the show by clicking "Use Default Show", or load a previously created show by clicking "Load Show".
 
 ## Create Show
-
+![Create Show](https://user-images.githubusercontent.com/38513513/46264227-1b0b9200-c4e8-11e8-8b27-d1e4ddb738cf.png)
+(dimensions 800 x 575)
 This is the design for the "Create Show" screen. This screen is made up of four primary sections: Modules, Videos, Configurations, and System.
 
 ### Modules
