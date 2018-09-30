@@ -3,6 +3,7 @@
 ## Load/Create Show
 ![Get Started](https://user-images.githubusercontent.com/12420311/46263228-733b9780-c4da-11e8-97f3-7e5add44e4fc.png)
 (dimensions 800 x 575)
+
 This screen will load immediately after the splash screen. It will give users three options, either to create their own VJ show by clicking "Create Show", play music and use the default settings for the show by clicking "Use Default Show", or load a previously created show by clicking "Load Show".
 
 ## Create Show
@@ -24,6 +25,11 @@ The Videos sections is used as a list of the video clips that are available to t
 ### Configurations
 The Configurations section is used to define the technical configurations for the show, such as the audio input, the video output, and the video display quality. It also displays the "Start Show" and "Save" buttons. The "Start Show button allows the use to start the show and will take the user to the "Choose Display" screen. The "Save" button allows the user to save the created show to the computer.
 
+![Create Show Screen, Alt Design](https://user-images.githubusercontent.com/12420311/46264368-0f20cf80-c4ea-11e8-91f3-40a493bcd474.png)
+
+(800 x 575)
+
+This is the alternate design for the "Create Show" screen. It's design is similar to the Scratch programming tutorial, using building blocks to allow users to easily and efficiently build their own VJ shows. Users will drag one of the blocks from the left side of the screen into the middle of the screen, signaling that they want to use this measure in their show. They will be able to change the values in the blocks, for example, "if beat = 100" instead of "if beat > 50" which is shown in the design. After choosing the first block, users can choose to display or randomize a video effect, video clip, or play a sound. Users can import these clips or sounds using the "Add Clips" button above the bottom display. They can continue adding blocks until they are satisfied with their show, in which case they can save their work using the save button.
 ## Choose Display
 
 ## Full Screen
