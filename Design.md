@@ -8,7 +8,8 @@ This screen will load immediately after the splash screen. It will give users th
 ## Create Show
 ![Create Show](https://user-images.githubusercontent.com/38513513/46264227-1b0b9200-c4e8-11e8-8b27-d1e4ddb738cf.png)
 (dimensions 800 x 575)
-This is the design for the "Create Show" screen. This screen is made up of four primary sections: Modules, Videos, Configurations, and System.
+
+This is the design for the "Create Show" screen. This screen is made up of four primary sections: Modules, Videos, and Configurations.
 
 ### Modules
 The Modules section is used as the primary section for creating the show. Each module within the Module section represents an event that can be triggered during a show. The user creates a module by pressing the "+" symbol found in the top right of the "Modules" section. The Modules section also features a scroll bar that enables the user to scroll to more modules in the amount of modules fills up what will fit within the section. Each module contains three options: Video Clip, Effects, and Parameters. 
@@ -22,8 +23,6 @@ Parameters is the only option that is required to be populated, as it is used to
 The Videos sections is used as a list of the video clips that are available to the user. It features a "default" section that displays DJ-VJ's built in video clips, as well as an "imported" section that displays the video clips that the user has imported into DJ-VJ. Each clip in the Videos section also features a small thumbnail to the right of its name that represents a small preview of the video clip. The user can import video clips by pressing the "+" symbol in the top right of the "imported" section.
 ### Configurations
 The Configurations section is used to define the technical configurations for the show, such as the audio input, the video output, and the video display quality. It also displays the "Start Show" and "Save" buttons. The "Start Show button allows the use to start the show and will take the user to the "Choose Display" screen. The "Save" button allows the user to save the created show to the computer
-### System
-The System section is the standard systems bar that houses the "File", "Edit", "View", "Help", etc buttons/menus. These menus will allow the user to utilize standard system functions, such as save and undo. 
 
 ## Choose Display
 
