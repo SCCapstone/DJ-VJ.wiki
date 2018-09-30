@@ -22,7 +22,7 @@ Parameters is the only option that is required to be populated, as it is used to
 ### Videos
 The Videos sections is used as a list of the video clips that are available to the user. It features a "default" section that displays DJ-VJ's built in video clips, as well as an "imported" section that displays the video clips that the user has imported into DJ-VJ. Each clip in the Videos section also features a small thumbnail to the right of its name that represents a small preview of the video clip. The user can import video clips by pressing the "+" symbol in the top right of the "imported" section.
 ### Configurations
-The Configurations section is used to define the technical configurations for the show, such as the audio input, the video output, and the video display quality. It also displays the "Start Show" and "Save" buttons. The "Start Show button allows the use to start the show and will take the user to the "Choose Display" screen. The "Save" button allows the user to save the created show to the computer
+The Configurations section is used to define the technical configurations for the show, such as the audio input, the video output, and the video display quality. It also displays the "Start Show" and "Save" buttons. The "Start Show button allows the use to start the show and will take the user to the "Choose Display" screen. The "Save" button allows the user to save the created show to the computer.
 
 ## Choose Display
 
