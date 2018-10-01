@@ -41,6 +41,7 @@ This interface of the app will prompt users to choose between playing a video ci
 
 ## Full Screen
 ![](https://user-images.githubusercontent.com/33046925/46268005-0a6a1480-c506-11e8-9416-f2d8e42ebcd1.png)
+This is the full screen mode in the editor where you can watch what your video will look like to the audio being inputted.
 
 ## Video/Audio Waveform
 ![](https://user-images.githubusercontent.com/33046925/46267995-03430680-c506-11e8-88b8-80bf4a809cf7.png)
