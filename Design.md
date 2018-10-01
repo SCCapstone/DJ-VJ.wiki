@@ -32,6 +32,9 @@ The Configurations section is used to define the technical configurations for th
 This is the alternate design for the "Create Show" screen. It's design is similar to the Scratch programming tutorial, using building blocks to allow users to easily and efficiently build their own VJ shows. Users will drag one of the blocks from the left side of the screen into the middle of the screen, signaling that they want to use this measure in their show. They will be able to change the values in the blocks, for example, "if beat = 100" instead of "if beat > 50" which is shown in the design. After choosing the first block, users can choose to display or randomize a video effect, video clip, or play a sound. Users can import these clips or sounds using the "Add Clips" button above the bottom display. They can continue adding blocks until they are satisfied with their show, in which case they can save their work using the save button.
 ## Choose Display
 ![Presentation option](https://user-images.githubusercontent.com/32934367/46265601-f5858500-c4f5-11e8-969e-5c045b1e5ec2.jpg)
+
+This interface of the app will prompt users to choose between playing a video cinematic or waveform base visual. On the upper left corner of the concept that shows an arrow pointing left, allows users to visit the previous page. The gear that is seen on the upper right corner of the photo will allow users to display settings. The two main prompts in the middle of the display are for the users to choose between cinematic or waveform visual presentation.
+
 ## Full Screen
 
 ## Video/Audio Waveform
