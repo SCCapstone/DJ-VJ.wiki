@@ -35,3 +35,6 @@ This is the alternate design for the "Create Show" screen. It's design is simila
 ## Full Screen
 
 ## Video/Audio Waveform
+
+## Color Scheme
+![Color Scheme](https://user-images.githubusercontent.com/38513513/46264539-12b55600-c4ec-11e8-8f0d-9e845a3dfb99.png)
