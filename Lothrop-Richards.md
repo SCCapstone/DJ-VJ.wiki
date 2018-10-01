@@ -4,3 +4,10 @@
 
 ## September (2nd - 8th)
 
+## September (9th - 15)
+
+## September (16th - 22nd)
+* Designed a rough draft of a portion of the app on paper
+
+## September (23rd - 29th)
+* Designed a rough draft of a portion of the app with computer software
