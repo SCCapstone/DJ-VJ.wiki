@@ -45,6 +45,7 @@ This is the full screen mode in the editor where you can watch what your video w
 
 ## Video/Audio Waveform
 ![](https://user-images.githubusercontent.com/33046925/46267995-03430680-c506-11e8-88b8-80bf4a809cf7.png)
+This is the waveform editor mode where you have a windowed view of your video in the middle right side of the screen. Below that is the waveform view of the audio input. With the buttons on the side, you can control where you are in the video and audio. You can also focus on certain parts of the audio with the zoom features. The middle left hand side shows all of the audio that you inputted into this work station with the length of the audio next to it, along with the sample rate right next to that. Then above that, you have standard controls and options like save, import, open, etc.
 
 ## Color Scheme
 ![Color Scheme](https://user-images.githubusercontent.com/38513513/46264539-12b55600-c4ec-11e8-8f0d-9e845a3dfb99.png)
