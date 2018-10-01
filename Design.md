@@ -40,6 +40,7 @@ This is the alternate design for the "Create Show" screen. It's design is simila
 This interface of the app will prompt users to choose between playing a video cinematic or waveform base visual. On the upper left corner of the concept that shows an arrow pointing left, allows users to visit the previous page. The gear that is seen on the upper right corner of the photo will allow users to display settings. The two main prompts in the middle of the display are for the users to choose between cinematic or waveform visual presentation.
 
 ## Full Screen
+![](https://user-images.githubusercontent.com/33046925/46268005-0a6a1480-c506-11e8-9416-f2d8e42ebcd1.png)
 
 ## Video/Audio Waveform
 ![](https://user-images.githubusercontent.com/33046925/46267995-03430680-c506-11e8-88b8-80bf4a809cf7.png)
