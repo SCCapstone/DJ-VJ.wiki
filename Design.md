@@ -42,7 +42,7 @@ This interface of the app will prompt users to choose between playing a video ci
 ## Full Screen
 
 ## Video/Audio Waveform
-![](https://github.com/SCCapstone/DJ-VJ/issues/2#issuecomment-425778683)
+![](https://user-images.githubusercontent.com/33046925/46267995-03430680-c506-11e8-88b8-80bf4a809cf7.png)
 
 ## Color Scheme
 ![Color Scheme](https://user-images.githubusercontent.com/38513513/46264539-12b55600-c4ec-11e8-8f0d-9e845a3dfb99.png)
