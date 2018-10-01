@@ -1,3 +1,5 @@
+### September 24th - September 30th, 2018
+This week, I created the detailed designs for the "Load Show/Create Show Options" screen design, as well as the alt design for the "Create Show" screen, using the mockflow website.
 ### September 17th - September 23rd, 2018
 This week, I created some rough sketches to bring to our group meeting so we could decide what we wanted the screens of our app to look like. Once we talked about them during the group meeting, I made the "Load Show/Create Show Options" screen design, as well as the alt design for the "Create Show" screen.
 ### September 10th - September 16th, 2018
