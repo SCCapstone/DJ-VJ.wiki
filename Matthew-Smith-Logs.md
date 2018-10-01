@@ -1,5 +1,10 @@
 ## 30 Septmeber 2018 (24 Sept - 30 Sept)
 * experimented with draw.io
+* created Designs page in wiki
+* added headers to Design page
+* updated wiki side bar with Design page
+* created detailed design for "create show" screen using mockflow.com
+* created color scheme graphic
 
 ## 23 September 2018 (17 Sept - 23 Sept)
 * got JetBrains education license
