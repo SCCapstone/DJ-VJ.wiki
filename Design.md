@@ -1,5 +1,7 @@
 ## Splash Screen (Home)
 ![Splash Screen](https://user-images.githubusercontent.com/42659795/46266188-f0730680-c4f2-11e8-9da5-f10349f2385a.png)
+(dimensions 800 x 575)
+
 This is the screen that will display once the app is opened. It will appear for a brief moment and then the next screen, Load/Create Show will appear.
 
 ## Load/Create Show
