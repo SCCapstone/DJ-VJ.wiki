@@ -1,3 +1,6 @@
+## 7 October 2018 (1 Oct - 7 Oct)
+* team met with professor to discuss project updates
+
 ## 30 Septmeber 2018 (24 Sept - 30 Sept)
 * experimented with draw.io
 * created Designs page in wiki
