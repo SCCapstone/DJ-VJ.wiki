@@ -10,6 +10,7 @@ There will be a command-line interpreter for running the .djvj programs, will ru
 
 For next meeting:
 - look into python library for listening to microphone
+- requirements and research milestones
 
 ### Sep 18, 2018
 Did not atttend:
