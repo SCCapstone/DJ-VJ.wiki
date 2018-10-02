@@ -1,3 +1,16 @@
+### Oct 2, 2018
+
+Have been talking to client but not met with him. Have slack with him.
+
+[Design](https://github.com/SCCapstone/DJ-VJ/wiki/Design) looks good. Good feature set.
+
+Using [TkInter - Python Wiki](https://wiki.python.org/moin/TkInter) for GUI.
+
+There will be a command-line interpreter for running the .djvj programs, will run on Pis.  Put this in Requirements.
+
+For next meeting:
+- look into python library for listening to microphone
+
 ### Sep 18, 2018
 Did not atttend:
 - Joseph Martin [@jcm5](https://github.com/jcm5)
