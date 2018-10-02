@@ -1,3 +1,13 @@
+# 1 October 2018 (1st Oct - 7th October)
+* TBD
+
+# 24 September 2018 (24th Sept - 30th Sept)
+* Created digital draft of splash screen
+* Worked with team to establish color scheme
+* Practiced learning and writing python
+* Tooled around with Tkinter
+* Researched pyqt as a possible resource for gui design
+
 # 23 September 2018 (17th Sept - 23rd Sept)
 * Met with team to plan and divide work for module 5
 * Designed a rough Splash Screen for the project
