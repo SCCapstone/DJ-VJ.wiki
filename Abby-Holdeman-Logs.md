@@ -1,3 +1,5 @@
+### October 1st - October 6th, 2018
+This week, I started researching how to create GUI interfaces in Python for Milestone 3, in which I will create a basic GUI interface for the main screen of the DJ-VJ app, allowing a user to create a show, load a show, or use the default show. If a user chooses to load a show, the file explorer will expand. Right now, I'm looking at using Tkinter, but this may change.
 ### September 24th - September 30th, 2018
 This week, I created the detailed designs for the "Load Show/Create Show Options" screen design, as well as the alt design for the "Create Show" screen, using the mockflow website.
 ### September 17th - September 23rd, 2018
