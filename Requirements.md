@@ -1,15 +1,28 @@
 Oct 5 Team Meeting Notes:
 
-* detect audio input
-** test
+### detect audio input
+* linux specific ?
 
-* get audio from microphone input
+### get audio from microphone input
+* set up audio stream listening?
 
-* analyze audio
+### analyze audio
+* analyze per sample rate?
+* what parameters?: amplitude, pitch, rhythm/speed,
 
-* choose video / effect based on audio
+### choose video / effect based on audio
+* what effects? 
+* rules based on audio
 
-* apply effect to video ???
+### apply effect to video ???
+* save video in memory?
 
-* output video to video output
+### output video to video output
+* detect video output ?
+* send data 
 
+### Editor GUI
+* create file format ? 
+
+### Command line interpreter
+* create our own file format? (.djvj)
