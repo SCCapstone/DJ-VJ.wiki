@@ -1,6 +1,7 @@
 #### General
 * [Home](https://github.com/SCCapstone/DJ-VJ/wiki)
 * [Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
+* [Requirements](https://github.com/SCCapstone/DJ-VJ/wiki/Requirements)
 #### Personas
 * [Russell Saltzman - Video Jockey](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-Russell-Saltzman-,-Video-Jockey)
 * [Linda Timmons - Nightclub Owner](https://github.com/SCCapstone/DJ-VJ/wiki/Persona---Linda-Timmons,-Nightclub-Owner)
