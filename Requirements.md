@@ -1,5 +1,14 @@
 Oct 5 Team Meeting Notes:
 
+## Research
+Matt - audio analysis (open audio file and print out the amplitude level)
+Michael - read video and play/display video
+Abby - Python GUI
+Joe - 
+Omari - 
+* need video effects 
+* need microphone input
+
 ### detect audio input
 * linux specific ?
 
@@ -23,6 +32,14 @@ Oct 5 Team Meeting Notes:
 
 ### Editor GUI
 * create file format ? 
+* splash screen
+* load/create screen
+* create show
+* choose display
+* preview / live viewing screen
+* tie GUI buttons/etc to program functions
 
 ### Command line interpreter
 * create our own file format? (.djvj)
+* read file, execute show
+
