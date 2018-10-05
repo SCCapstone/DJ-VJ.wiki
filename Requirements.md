@@ -2,9 +2,13 @@ Oct 5 Team Meeting Notes:
 
 ## Research
 Matt - audio analysis (open audio file and print out the amplitude level)
+
 Michael - read video and play/display video
+
 Abby - Python GUI
+
 Joe - 
+
 Omari - 
 * need video effects 
 * need microphone input
