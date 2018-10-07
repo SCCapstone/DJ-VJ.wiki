@@ -1,3 +1,5 @@
+# September 6-7
+Met with a member of the group and we decided on who was going to research what and get a demo ready to present 
 # September 29-30
 We didn't meet this week, but we communicated as to how we were going to go about making our more official designs of our rough designs of out app.  I made an graphic version of my rough draft of the full screen window, and the windowed view mode of the editor part of our app and uploaded them to our wiki page for our graphic designs.
 # September 22-23
