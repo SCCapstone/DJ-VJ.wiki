@@ -1,5 +1,10 @@
+## 14 October (8 Oct - 14 Oct)
+* set up research github repo
+* set up pycharm project
+
 ## 7 October 2018 (1 Oct - 7 Oct)
 * team met with professor to discuss project updates
+* met with team to plan requirements and research
 
 ## 30 Septmeber 2018 (24 Sept - 30 Sept)
 * experimented with draw.io
