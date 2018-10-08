@@ -11,3 +11,6 @@
 
 ## September (23rd - 29th)
 * Designed a rough draft of a portion of the app with computer software
+
+## September (30th - 6th)
+* Research information on how to relate hardware and software portions of the project together
