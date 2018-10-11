@@ -2,9 +2,13 @@
 * set up research github repo: [Matthew Smith Milestone 3 Repo](https://github.com/SCCapstone/m3-mattsmith803)
 * set up pycharm project
 * committed research code
-* able to read wav files
-* able to get frequencies of basic sine waves
+* able to read wav files with aubio
+* able to get sample frequencies with aubio
 * able to convert those frequencies to pitches
+* experimented with pyaudio - good for basic playback, audio routing, not really processing
+* experimented with pydub - can do some processing (like amplitude), but seems to have to load a wav file
+* resource for future live processing [resource1](https://github.com/aubio/aubio/issues/78)
+# 2nd resource for future live processing [resource2](https://github.com/aubio/aubio/blob/master/python/demos/demo_pyaudio.py)
 
 ## 7 October 2018 (1 Oct - 7 Oct)
 * team met with professor to discuss project updates
