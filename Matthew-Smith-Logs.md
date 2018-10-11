@@ -1,14 +1,15 @@
 ## 14 October (8 Oct - 14 Oct)
 * set up research github repo: [Matthew Smith Milestone 3 Repo](https://github.com/SCCapstone/m3-mattsmith803)
-* set up pycharm project
 * committed research code
 * able to read wav files with aubio
 * able to get sample frequencies with aubio
 * able to convert those frequencies to pitches
-* experimented with pyaudio - good for basic playback, audio routing, not really processing
-* experimented with pydub - can do some processing (like amplitude), but seems to have to load a wav file
-* resource for future live processing [resource1](https://github.com/aubio/aubio/issues/78)
-* 2nd resource for future live processing [resource2](https://github.com/aubio/aubio/blob/master/python/demos/demo_pyaudio.py)
+* aubio seems to be able to do pitch, tempo, possibly amplitude (with onset?)
+* aubio is quite complicated to use. Need more understanding of digital audio theory to fully grasp. Documentation is not great.
+* experimented with pyaudio - good for basic playback, audio routing, not really processing. Okay documentation.
+* experimented with pydub - can do some processing (like amplitude), but seems to have to load a wav file. Good documentation
+* resource for future live processing with aubio [resource1](https://github.com/aubio/aubio/issues/78)
+* 2nd resource for future live processing with aubio [resource2](https://github.com/aubio/aubio/blob/master/python/demos/demo_pyaudio.py)
 
 ## 7 October 2018 (1 Oct - 7 Oct)
 * team met with professor to discuss project updates
