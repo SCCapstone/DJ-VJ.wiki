@@ -8,7 +8,7 @@
 * experimented with pyaudio - good for basic playback, audio routing, not really processing
 * experimented with pydub - can do some processing (like amplitude), but seems to have to load a wav file
 * resource for future live processing [resource1](https://github.com/aubio/aubio/issues/78)
-# 2nd resource for future live processing [resource2](https://github.com/aubio/aubio/blob/master/python/demos/demo_pyaudio.py)
+* 2nd resource for future live processing [resource2](https://github.com/aubio/aubio/blob/master/python/demos/demo_pyaudio.py)
 
 ## 7 October 2018 (1 Oct - 7 Oct)
 * team met with professor to discuss project updates
