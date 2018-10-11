@@ -1,6 +1,10 @@
 ## 14 October (8 Oct - 14 Oct)
-* set up research github repo
+* set up research github repo: [Matthew Smith Milestone 3 Repo](https://github.com/SCCapstone/m3-mattsmith803)
 * set up pycharm project
+* committed research code
+* able to read wav files
+* able to get frequencies of basic sine waves
+* able to convert those frequencies to pitches
 
 ## 7 October 2018 (1 Oct - 7 Oct)
 * team met with professor to discuss project updates
