@@ -1,18 +1,5 @@
 Oct 5 Team Meeting Notes:
 
-## Research
-Matt - audio analysis (open audio file and print out the pitches per sample)
-
-Michael - read video and play/display video
-
-Abby - Python GUI
-
-Joe - 
-
-Omari - 
-* need video effects 
-* need microphone input
-
 ### detect audio input
 * linux specific ?
 
