@@ -1,7 +1,7 @@
 Oct 5 Team Meeting Notes:
 
 ## Research
-Matt - audio analysis (open audio file and print out the amplitude level)
+Matt - audio analysis (open audio file and print out the pitches per sample)
 
 Michael - read video and play/display video
 
