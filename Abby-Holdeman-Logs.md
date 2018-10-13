@@ -1,3 +1,6 @@
+### October 7th - October 13th, 2018
+[Abby Holdeman Python GUI repo](https://github.com/SCCapstone/m3-aholdeman)
+This week, I finished my research project for Milestone 3, creating a python GUI that will hopefully serve as the main screen for our GUI later in the project. To do this, I used tkinter. As a group, we met with our client, Simon Tarr, which gave us a better idea of what we needed to do. He mentioned that an app would be nice, so I began to do research about python development for iOS apps, specifically looking at kivy. I used the notes taken from our meeting with Simon to formulate our requirements page. 
 ### October 1st - October 6th, 2018
 This week, I started researching how to create GUI interfaces in Python for Milestone 3, in which I will create a basic GUI interface for the main screen of the DJ-VJ app, allowing a user to create a show, load a show, or use the default show. If a user chooses to load a show, the file explorer will expand. Right now, I'm looking at using Tkinter, but this may change.
 ### September 24th - September 30th, 2018
