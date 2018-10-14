@@ -1,107 +1,80 @@
-# Matt Dr. Tarr Meeting Notes
+# Requirements
+![DJ-VJ splash screen](https://user-images.githubusercontent.com/42659795/46266188-f0730680-c4f2-11e8-9da5-f10349f2385a.png)
 
-## MVP
-* Plays loaded clips that play in a sequence based on audio input
+#### 1. Display the splash-screen while the program loads
 
-## GENERAL VISION
-* Program that just plugs in and works
-* Goal is to give options to his clients, live show vs using the app
-* Minimum power
-* Raspberry pi or iOS app
+![Get Started](https://user-images.githubusercontent.com/12420311/46263228-733b9780-c4da-11e8-97f3-7e5add44e4fc.png)
 
+#### 2. Main screen displays three options -- the option to create a show, the option to load and play a show, or the option to load and play a show with default settings and default clips.
 
-* Doesn’t care about video effects
-* He creates his own effects usually baked into video
-* Generally effects aren’t really random
-* Doesn’t necessarily have to be the same show every time given the same piece of music/performance
+![Create Show](https://user-images.githubusercontent.com/38513513/46264227-1b0b9200-c4e8-11e8-8b27-d1e4ddb738cf.png)
 
-## Program would determine:
-### Specific from Dr. Tarr:
-* when to play a clip
-* transitions between clips
-* layer clips on top of other clips
-* speed of the clip
-### Ideas
-* alter frame rates
-* which sub show to play (use clip naming strategy?)
+#### 3. Create Show screen
+     
+- 3.1. User can create modules specifying parameters that the program will listen for to change the displayed video clip
+        
 
-## Program would listen to:
-* tempo/bpm
-* time signature?
-* key signature?
-* pitch / chords
-* amplitude/volume
-* anything else that is technically possible
+    - 3.1.1. Parameters can include tempo/bpm, pitch/chords, amplitude/volume, possibly key signature or time signature.
 
-* Specific target audience is for classical musicians who are performing experimental musical
+    - 3.1.2. Modules will be started once a certain "trigger" parameter is met
 
-# Tech specs:
-* has to be 1080p
-* cannot have any lag, must be real time
-* videos could be as small as 1GB, as large as 64+GB
-* Possibly video codec: Apple Prores, Quicktime Animation Format, Motion JPEG
-* ~20 clips per show (some unique, some different versions of the same clip)
+- 3.2. User can upload their own video clips to put in the show
 
-## General thoughts / ideas / questions
-* Typical venue = concert hall
-* How does the program know when the performance has begun? Has ended?
-* The clips are an artistic representation of the musical piece. Dr. Tarr is given the score or the piece before hand and then creates the clips based on that.
-* Our program is more or less the creative display of those clips. 
-* A lot like triggering in Ableton Live except with images and smarter
+![](https://user-images.githubusercontent.com/33046925/46267995-03430680-c506-11e8-88b8-80bf4a809cf7.png)
 
-## Sample Dr. Tarr creating show:
-* films clips based on score/recording
-* adds effects that add to artistic vision
+ 3.3. User can upload their own audio clips to test parameters
+    
+- 3.4. User can save a show as a .djvj file type
 
-* now tries to create creative way to display those clips
-* listens to score
-* here are the loud parts, soft parts
-* comes up with general order for the clips
-* When something is X loud, play this
-* NOW listen for this tempo
-* Listening for piccolo (something that’s high)
-* Listening for silence
+    - 3.4.1. Create a .djvj file type
 
-## Programs Dr. Tarr Referenced:
-* Cycling ’74 Max
-* Ableton Live
+- 3.5. User can load a previously saved show to continue to work on
 
+    - 3.5.1. Program can read a .djvj file type
 
+#### 4. Audio (client focus)
 
+- 4.1. Program can identify tempo/bpm
 
-# Oct 5 Team Meeting Notes
+- 4.2. Program can identify pitch
 
-### detect audio input
-* linux specific ?
+- 4.3. Program can identify different chords
 
-### get audio from microphone input
-* set up audio stream listening?
+- 4.4. Program can identify amplitude/volume
 
-### analyze audio
-* analyze per sample rate?
-* what parameters?: amplitude, pitch, rhythm/speed,
+- 4.5. Program can identify key signature/time signature
 
-### choose video / effect based on audio
-* what effects? 
-* rules based on audio
+- 4.6. Program can identify when the music starts/when the music stops
 
-### apply effect to video ???
-* save video in memory?
+#### 5. Video (client focus)
 
-### output video to video output
-* detect video output ?
-* send data 
+- 5.1. Program can play a video clip provided
 
-### Editor GUI
-* create file format ? 
-* splash screen
-* load/create screen
-* create show
-* choose display
-* preview / live viewing screen
-* tie GUI buttons/etc to program functions
+- 5.2. Program can switch between video clips on cue
 
-### Command line interpreter
-* create our own file format? (.djvj)
-* read file, execute show
+- 5.3. Program can change playback speed of a video clip
 
+- 5.4. Program can layer clips on top of each other
+
+- 5.5. Program can play transitions between clips
+
+#### 6. Load Show
+
+- 6.1. User can choose a .djvj file to load
+
+- 6.2. Program can read a .djvj file and load the show parameters and triggers specified
+
+#### 7. Default Show
+
+- 7.1. There is a default show that users can select
+
+    - 7.1.1. Show contains default parameters and default video clips
+
+![](https://user-images.githubusercontent.com/33046925/46268005-0a6a1480-c506-11e8-9416-f2d8e42ebcd1.png)
+
+#### 8. Display Show (minimal viable product - client focus)
+
+- 8.1. Program will display video
+
+- 8.2. Program will display video based on audio input, following parameters laid out in .djvj show file.
+ 
