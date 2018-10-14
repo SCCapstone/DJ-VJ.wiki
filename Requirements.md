@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 ![DJ-VJ splash screen](https://user-images.githubusercontent.com/42659795/46266188-f0730680-c4f2-11e8-9da5-f10349f2385a.png)
 
 #### 1. Display the splash-screen while the program loads
