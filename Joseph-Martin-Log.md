@@ -1,3 +1,9 @@
+# 8 October 2018 (8th Oct - 14th October)
+* Researched python using tkinter and django
+* Used django to create a simple polling application
+* Used python and tkinter to create a sound recording program for m3
+* Link to m3 repo: [SoundSave](https://github.com/SCCapstone/m3-jcm5) 
+
 # 1 October 2018 (1st Oct - 7th October)
 * TBD
 
