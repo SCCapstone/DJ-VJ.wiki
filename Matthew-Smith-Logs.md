@@ -11,6 +11,9 @@
 * resource for future live processing with aubio [resource1](https://github.com/aubio/aubio/issues/78)
 * 2nd resource for future live processing with aubio [resource2](https://github.com/aubio/aubio/blob/master/python/demos/demo_pyaudio.py)
 * upon further testing, it seems aubio is not ideal for analyzing musical chords, its pitch detection is best for individual notes
+* took meeting notes during meeting with team and client meeting
+* share notes with team to help create requirements
+* assisted with requirements creation
 
 ## 7 October 2018 (1 Oct - 7 Oct)
 * team met with professor to discuss project updates
