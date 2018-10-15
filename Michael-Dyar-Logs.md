@@ -1,3 +1,5 @@
+# October 13-14
+We finally met with Professor Simon to discuss how he wanted his app to be and where we should go moving forward with it. We also all did research on different subject that could help us built the app that he wants.  I did research on video playback and more specifically video playback frame by frame.  I made working code using opencv that plays it back with a sample video that I had on my phone.  
 # September 6-7
 Met with a member of the group and we decided on who was going to research what and get a demo ready to present 
 # September 29-30
