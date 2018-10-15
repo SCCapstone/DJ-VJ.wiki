@@ -35,14 +35,24 @@
 #### 4. Audio (client focus)
 
 - 4.1. Program can identify tempo/bpm
+   
+   - 4.1.1. Program can detect changes in tempo/bpm
 
 - 4.2. Program can identify pitch
 
+    - 4.2.1. Program can detect changes in pitch
+
 - 4.3. Program can identify different chords
+
+    - 4.3.1. Program can detect changes in chords
 
 - 4.4. Program can identify amplitude/volume
 
+    - 4.4.1. Program can detect changes in amplitude/volume
+
 - 4.5. Program can identify key signature/time signature
+    
+    - 4.1.1. Program can detect changes in signatures
 
 - 4.6. Program can identify when the music starts/when the music stops
 
