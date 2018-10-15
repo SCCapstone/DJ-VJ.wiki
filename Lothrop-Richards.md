@@ -14,3 +14,7 @@
 
 ## September (30th - 6th)
 * Research information on how to relate hardware and software portions of the project together
+
+## October (7th - 13th)
+* Learned how to use opencv for image processing (Beginner)
+* Met with Client 
