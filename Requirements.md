@@ -50,11 +50,15 @@
 
     - 4.4.1. Program can detect changes in amplitude/volume
 
-- 4.5. Program can identify key signature/time signature
+- 4.5. Program can identify key signature
     
-    - 4.1.1. Program can detect changes in signatures
+    - 4.5.1. Program can detect changes in signatures
 
-- 4.6. Program can identify when the music starts/when the music stops
+- 4.6. Program can identify time signature
+
+    - 4.6.1. Program can detect changes in signatures
+
+- 4.7. Program can identify when the music starts/when the music stops
 
 #### 5. Video (client focus)
 
