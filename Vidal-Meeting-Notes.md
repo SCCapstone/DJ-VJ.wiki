@@ -1,3 +1,13 @@
+### Oct 16, 2018
+- Lothrop Richards [@LothropRO](https://github.com/LothropRO)
+- Timothy Dyar [@TMike1996](https://github.com/TMike1996)
+
+POC issues look good, but are more than what we need. Added [#13](../issues/13) so they will simplify, then I will approve.
+
+For next meeting:
+- start coding
+- demo
+
 ### Oct 2, 2018
 
 Have been talking to client but not met with him. Have slack with him.
