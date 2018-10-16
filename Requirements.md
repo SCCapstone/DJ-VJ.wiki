@@ -34,27 +34,27 @@
 
 #### 4. Audio (client focus)
 
-- 4.1. Program can identify tempo/bpm
+- 4.1. Program can identify tempo/bpm (parameter)
    
    - 4.1.1. Program can detect changes in tempo/bpm
 
-- 4.2. Program can identify pitch
+- 4.2. Program can identify pitch (parameter)
 
     - 4.2.1. Program can detect changes in pitch
 
-- 4.3. Program can identify different chords
+- 4.3. Program can identify different chords (parameter)
 
     - 4.3.1. Program can detect changes in chords
 
-- 4.4. Program can identify amplitude/volume
+- 4.4. Program can identify amplitude/volume (parameter)
 
     - 4.4.1. Program can detect changes in amplitude/volume
 
-- 4.5. Program can identify key signature
+- 4.5. Program can identify key signature (parameter)
     
     - 4.5.1. Program can detect changes in signatures
 
-- 4.6. Program can identify time signature
+- 4.6. Program can identify time signature (parameter)
 
     - 4.6.1. Program can detect changes in signatures
 
@@ -66,11 +66,11 @@
 
 - 5.2. Program can switch between video clips on cue
 
-- 5.3. Program can change playback speed of a video clip
+- 5.3. Program can change playback speed of a video clip (effects)
 
-- 5.4. Program can layer clips on top of each other
+- 5.4. Program can layer clips on top of each other (effects)
 
-- 5.5. Program can play transitions between clips
+- 5.5. Program can play transitions between clips (effects)
 
 #### 6. Load Show
 
