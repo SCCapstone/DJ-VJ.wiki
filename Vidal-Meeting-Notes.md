@@ -1,3 +1,14 @@
+### Oct 17, 2018
+
+POC Issues approved:
+
+[#9 Load Show / Playback of Show](../issues/9)  
+[#8 Displaying Video](../issues/8)  
+[#7 Audio Input](../issues/7)  
+[#6 Audio Detection](../issues/6)  
+[#5 Main screen gives users options to create or load show.](../issues/5)  
+[#4 Display the splash-screen while the program loads](../issues/4)
+
 ### Oct 16, 2018
 - Lothrop Richards [@LothropRO](https://github.com/LothropRO)
 - Timothy Dyar [@TMike1996](https://github.com/TMike1996)
