@@ -2,6 +2,7 @@ Welcome to the DJ-VJ wiki!
 
 ## [Project Description](https://github.com/SCCapstone/DJ-VJ/wiki/Project-Description)
 ## [Requirements](https://github.com/SCCapstone/DJ-VJ/wiki/Requirements)
+## [Architecture](https://github.com/SCCapstone/DJ-VJ/wiki/Architecture)
 
 ## Personas
 * [Russell Saltzman - Video Jockey](https://github.com/SCCapstone/DJ-VJ/wiki/Persona-Russell-Saltzman-,-Video-Jockey)
