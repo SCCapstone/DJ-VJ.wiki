@@ -92,3 +92,5 @@
 
 - 8.2. Program will display video based on audio input, following parameters laid out in .djvj show file.
  
+
+Approved
