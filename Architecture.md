@@ -8,4 +8,5 @@ The main screen of the DJ-VJ GUI is an interface, allowing users to either selec
 
 - app maintains state through memory yo
 # Views
-![](https://user-images.githubusercontent.com/33046925/47275689-70830e00-d57f-11e8-90e6-ffb953175b0a.png)
+
+# Test
