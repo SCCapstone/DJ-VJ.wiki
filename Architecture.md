@@ -1,9 +1,8 @@
 # Models
 ## Audio Listener
 ![](https://user-images.githubusercontent.com/38513513/47275159-d325db00-d57a-11e8-83e4-911aa78669e8.png)
-The Audio Listener for DJ-VJ is made up of a source, a current sample, and a set of parameters. The source is where the Audio Listener gets the samples of the audio that are then analyzed. As the program iterates through the audio data, it updates the Audio Listener’s current sample. A sample is analyzed and is used to create the parameters. The parameters are a set of data that represents the audio found in the sample. Each piece of data is found using its related function. 
 
-
+## GUI
 ![gui uml](https://user-images.githubusercontent.com/12420311/47252223-d439f980-d40e-11e8-842d-0657834ebb38.png)
 
 The main screen of the DJ-VJ GUI is an interface, allowing users to either select Create Show or Load Show.  CreateShow has the attributes FileName, which is the name of the file the show parameters are saved under, FileLocation, where the show is saved, Parameter, which is the "if" statement the user creates, SoundAttribute, which is what the program is listening for (ie tempo, pitch, etc), Target, which is what target value will trigger the change, and Video, which is a file path to the location of the video. AddParameter combines SoundAttribute, Target, and Video to return into Parameter. CreateFile combines the created Parameter variables, FileName, and FileLocation to save the show file. LoadShow inherits FileName and FileLocation from CreateShow, and uses those attributes to load the parameters in LoadShow. SetModules takes the parameters, and turns them into lists, listing the groups of parameters that go together.
