@@ -12,6 +12,13 @@ The main screen of the DJ-VJ GUI is an interface, allowing users to either selec
 
 
 - app maintains state through memory yo
-# Views
+
+## Video Effects / Queuing
+![](https://user-images.githubusercontent.com/38513513/47297548-5c70f800-d5e3-11e8-824a-a569d77da8f7.png)
+As images are set by the user’s audio conditions, the video will be process by the opencv library. Opencv will be able to execute the need to add image effects and transition. As an assign audio piece is detected, the related image will be displayed along with an optional effect. Effects on an image is based on an array of numbers being calculated within each pixel additive color of the image. Within the ImageChange parameter, the function will take in the given image and compute each pixel with the series of numbers within the effect array. ColorS is the number of Additive colors within the pixel the program will change to display desire effect. 
+
+## Views
 ![](https://user-images.githubusercontent.com/33046925/47275689-70830e00-d57f-11e8-90e6-ffb953175b0a.png)
 When the audience views the show, the app will call a function to play the show.  That function will find the file it wants to play, and call the load show function.  The load show function is also connected to the Create Show function, but for the sake of the viewers, the show has already been made and they are trying to watch it. 
+
+
