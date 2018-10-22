@@ -1,4 +1,8 @@
 # Models
+## Audio Input
+![](https://user-images.githubusercontent.com/38513513/47297732-fa64c280-d5e3-11e8-92cf-7a70df1d038f.png)
+The audio input portion of DJ-VJ supports live recording of audio as well as playback of audio files. The user selects whether they want to record new audio or play an existing file, and based on that decision one of two streams is made. Upon loading the audio input class, an instream and outstream are initialized and, based on the users choice, these streams are manipulated to record audio(using the recorder class) or play a file(using the player file)
+
 ## Audio Listener
 ![](https://user-images.githubusercontent.com/38513513/47275159-d325db00-d57a-11e8-83e4-911aa78669e8.png)
 The Audio Listener for DJ-VJ is made up of a source, a current sample, and a set of parameters. The source is where the Audio Listener gets the samples of the audio that are then analyzed. As the program iterates through the audio data, it updates the Audio Listener’s current sample. A sample is analyzed and is used to create the parameters. The parameters are a set of data that represents the audio found in the sample. Each piece of data is found using its related function. 
