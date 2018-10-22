@@ -1,6 +1,10 @@
 # Models
 ## Audio Listener
 ![](https://user-images.githubusercontent.com/38513513/47275159-d325db00-d57a-11e8-83e4-911aa78669e8.png)
+The Audio Listener for DJ-VJ is made up of a source, a current sample, and a set of parameters. The source is where the Audio Listener gets the samples of the audio that are then analyzed. As the program iterates through the audio data, it updates the Audio Listener’s current sample. A sample is analyzed and is used to create the parameters. The parameters are a set of data that represents the audio found in the sample. Each piece of data is found using its related function. 
+
+The Audio Listener saves its data in memory.
+
 
 ![gui uml](https://user-images.githubusercontent.com/12420311/47252223-d439f980-d40e-11e8-842d-0657834ebb38.png)
 
