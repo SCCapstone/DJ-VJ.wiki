@@ -1,5 +1,6 @@
 ## 21 October (15 Oct - 21 Oct)
 * designed architecture for Audio Listener
+* communicated with team manager about Github issues
 * combined team diagrams and descriptions, organized architecture wiki page
 
 ## 14 October (8 Oct - 14 Oct)
