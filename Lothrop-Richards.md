@@ -17,4 +17,7 @@
 
 ## October (7th - 13th)
 * Learned how to use opencv for image processing (Beginner)
-* Met with Client 
+* Met with Client
+
+## October (14th - 20th)
+* Designed a UML (giving a brief description of it also)for the video effect aspect of the project
