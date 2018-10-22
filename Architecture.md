@@ -10,4 +10,4 @@ The main screen of the DJ-VJ GUI is an interface, allowing users to either selec
 - app maintains state through memory yo
 # Views
 ![](https://user-images.githubusercontent.com/33046925/47275689-70830e00-d57f-11e8-90e6-ffb953175b0a.png)
-
+When the audience views the show, the app will call a function to play the show.  That function will find the file it wants to play, and call the load show function.  The load show function is also connected to the Create Show function, but for the sake of the viewers, the show has already been made and they are trying to watch it. 
