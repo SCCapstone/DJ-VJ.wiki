@@ -1,4 +1,3 @@
-# Models
 ## Audio Input
 ![](https://user-images.githubusercontent.com/38513513/47297732-fa64c280-d5e3-11e8-92cf-7a70df1d038f.png)
 The audio input portion of DJ-VJ supports live recording of audio as well as playback of audio files. The user selects whether they want to record new audio or play an existing file, and based on that decision one of two streams is made. Upon loading the audio input class, an instream and outstream are initialized and, based on the users choice, these streams are manipulated to record audio(using the recorder class) or play a file(using the player file)
