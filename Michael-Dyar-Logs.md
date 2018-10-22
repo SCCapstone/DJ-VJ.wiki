@@ -1,3 +1,5 @@
+# October 21-22
+We met with Vidal and Tuesday and went over the planning of our app and the next milestone.  We then also met briefly afterwards to discuss how we were going to do the next milestone.  We then went on fall break. I complete the views diagram for our app and some of the connecting pieces for the app for the milestone
 # October 13-14
 We finally met with Professor Simon to discuss how he wanted his app to be and where we should go moving forward with it. We also all did research on different subject that could help us built the app that he wants.  I did research on video playback and more specifically video playback frame by frame.  I made working code using opencv that plays it back with a sample video that I had on my phone.  
 # September 6-7
