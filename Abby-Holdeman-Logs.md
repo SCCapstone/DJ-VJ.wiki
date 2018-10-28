@@ -1,3 +1,8 @@
+### October 21st - October 28th, 2018
+
+This week, I finished the "create file" portion of the GUI, and started working on the load-file if-statement portion. I merged my code into master through a pull request, and reviewed and approved Matt's PR also. I also chose a style guide for our code, deciding on Pylint, and created guidelines for how to format our code and how to submit pull requests, [which can be found here.](https://github.com/SCCapstone/DJ-VJ/wiki/PR-and-Style-Guidelines) I created a PR template so that all our pull requests follow the same format.
+
+
 ### October 14th - October 20th, 2018
 
 This week, I created the architecture diagram for the GUI portion of the DJ-VJ app. I also made a lot of headway on the “Create File” portion of the app, where the user can add parameters based on tempo, pitch, and others. The user can delete parameters if they change their mind, and view what’s parameters they have created. The user can also now choose a location to save the file, and name the file. All of this is on a branch of the repo, and I will create a PR to merge to master soon. Up next is deciphering the parameters to create if statements for them.
