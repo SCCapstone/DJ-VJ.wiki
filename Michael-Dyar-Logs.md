@@ -1,3 +1,5 @@
+# October 27-28
+This week we met up with each other and discussed what we had to do for this milestone and how to do it.  Later on in the week, me and a group member met up and created branches and pushed the code that we had created for the project to git hub and got it in the master branch of our teams git hub for the app
 # October 21-22
 We met with Vidal and Tuesday and went over the planning of our app and the next milestone.  We then also met briefly afterwards to discuss how we were going to do the next milestone.  We then went on fall break. I complete the views diagram for our app and some of the connecting pieces for the app for the milestone
 # October 13-14
