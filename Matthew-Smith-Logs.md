@@ -1,5 +1,7 @@
 ## 28 October (22 Oct - 28 Oct)
 * met with team to discuss milestone 9
+* added code for pitch detection
+* set up repo to require PRs to merge to master
 
 ## 21 October (15 Oct - 21 Oct)
 * designed architecture for Audio Listener
