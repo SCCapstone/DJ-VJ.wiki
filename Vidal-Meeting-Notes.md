@@ -1,3 +1,16 @@
+### Oct 30, 2018
+Did not attend:
+- Timothy Dyar [@TMike1996](https://github.com/TMike1996)
+
+Can do live pitch detection via microphone. Library has a confidence value.
+
+User can launch program, create a file, save file. Gui comes up. Showed a demo.
+
+Good progress. Keep it up! 👍 
+
+For next meeting:
+- demo
+
 ### Oct 17, 2018
 
 POC Issues approved:
