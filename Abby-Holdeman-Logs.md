@@ -1,3 +1,7 @@
+### October 29th - November 4th, 2018
+
+I didn't do much this week on the project, but I did begin to work on implementing the load-file element of the GUI.
+
 ### October 21st - October 28th, 2018
 
 This week, I finished the "create file" portion of the GUI, and started working on the load-file if-statement portion. I merged my code into master through a pull request, and reviewed and approved Matt's PR also. I also chose a style guide for our code, deciding on Pylint, and created guidelines for how to format our code and how to submit pull requests, [which can be found here.](https://github.com/SCCapstone/DJ-VJ/wiki/PR-and-Style-Guidelines) I created a PR template so that all our pull requests follow the same format.
