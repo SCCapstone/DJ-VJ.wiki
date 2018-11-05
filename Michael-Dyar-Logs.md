@@ -1,3 +1,5 @@
+# November 3-4
+This week we met with Vidal and discussed our progress of our app and what we need to continue working on going forward. We have worked some this week to improve our code.  
 # October 27-28
 This week we met up with each other and discussed what we had to do for this milestone and how to do it.  Later on in the week, me and a group member met up and created branches and pushed the code that we had created for the project to git hub and got it in the master branch of our teams git hub for the app
 # October 21-22
