@@ -1,3 +1,12 @@
+## 11 November (5 Nov - 11 Nov)
+* met with team to firm up coding plans, define proof of concept
+* helped restructure github code to reflect project architecture
+
+## 4 November (29 Oct - 4 Nov)
+* met with project manager to discuss project progress
+* scheduled team meeting
+* restructured pitch.py code
+
 ## 28 October (22 Oct - 28 Oct)
 * met with team to discuss milestone 9
 * added code for pitch detection
