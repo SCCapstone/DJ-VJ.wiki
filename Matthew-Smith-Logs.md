@@ -1,6 +1,7 @@
 ## 11 November (5 Nov - 11 Nov)
 * met with team to firm up coding plans, define proof of concept
 * helped restructure github code to reflect project architecture
+* reviewed and merged pull requests
 
 ## 4 November (29 Oct - 4 Nov)
 * met with project manager to discuss project progress
