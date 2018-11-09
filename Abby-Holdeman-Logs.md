@@ -1,3 +1,6 @@
+### November 5th - November 11th, 2018
+
+This week, we had a team meeting to discuss next steps for our project. During the meeting I suggested a restructuring of our code repo, which we did. I updated the README and main.py to call the GUI, which can later be expanded to call the audio/video as well. I added items to the .gitignore. 
 ### October 29th - November 4th, 2018
 
 I didn't do much this week on the project, but I did begin to work on implementing the load-file element of the GUI.
