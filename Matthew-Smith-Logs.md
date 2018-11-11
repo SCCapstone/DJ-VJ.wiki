@@ -3,6 +3,10 @@
 * helped restructure github code to reflect project architecture
 * reviewed and merged pull requests
 
+* updated main.py and pitch.py so that the audio listener instance is created from the main.py file so that it can use the parameters from the gui. See [Pull Request](https://github.com/SCCapstone/DJ-VJ/pull/44)
+* lots of code linting. See [Pull Request](https://github.com/SCCapstone/DJ-VJ/pull/44)
+* experimented with aubio confidence value for possibly helping with not analyzing random noise (ie clapping). Currently not working as expected. See [Pull Request](https://github.com/SCCapstone/DJ-VJ/pull/44)
+
 ## 4 November (29 Oct - 4 Nov)
 * met with project manager to discuss project progress
 * scheduled team meeting
