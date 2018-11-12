@@ -1,3 +1,5 @@
+# November 10-11
+This week we all met up to discuss what more we needed to research and organize to keep making progress on the creation of our app.  I did some research into finding different ways to play video files with Python.
 # November 3-4
 This week we met with Vidal and discussed our progress of our app and what we need to continue working on going forward. We have worked some this week to improve our code.  
 # October 27-28
