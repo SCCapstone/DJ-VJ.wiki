@@ -25,3 +25,7 @@
 ## October (22nd - 28th)
 * Updated imagetransition.py to change photos based off of uses input.
 * Created personal branch to work on code before placing it within the master branch
+
+## November (5th - 11th)
+* Research
+* Updated ImagePlay.py file   
