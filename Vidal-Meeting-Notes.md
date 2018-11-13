@@ -1,3 +1,13 @@
+### Nov 13, 2018
+Did not attend:
+- Joseph Martin [@jcm5](https://github.com/jcm5)
+
+Demo: splash screen, load a show, can listen on microphone and detect pitch.
+
+Good progress 👍 
+
+Checkout [Pipenv: Python Dev Workflow for Humans](https://pipenv.readthedocs.io/en/latest/)
+
 ### Oct 30, 2018
 Did not attend:
 - Timothy Dyar [@TMike1996](https://github.com/TMike1996)
