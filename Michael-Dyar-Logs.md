@@ -1,3 +1,5 @@
+# November 17-18
+We met up with Vidal to check on the progress of our app. We also have worked more and improving our app and adding more too it through git hub.  I have also been looking more into better video playback options. 
 # November 10-11
 This week we all met up to discuss what more we needed to research and organize to keep making progress on the creation of our app.  I did some research into finding different ways to play video files with Python.
 # November 3-4
