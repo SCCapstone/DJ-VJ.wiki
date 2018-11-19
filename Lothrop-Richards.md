@@ -29,3 +29,6 @@
 ## November (5th - 11th)
 * Research
 * Updated ImagePlay.py file   
+
+## November (12th - 18th)
+* Research 
