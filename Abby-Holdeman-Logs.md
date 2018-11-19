@@ -1,3 +1,7 @@
+### November 12th - November 18th, 2018
+
+This week, we demo-ed our project so far to Dr. Vidal to show him our progress towards reaching our proof of concept. I also help[ed another team-member edit code submitted in a pull request. 
+
 ### November 5th - November 11th, 2018
 
 This week, we had a team meeting to discuss next steps for our project. During the meeting I suggested a restructuring of our code repo, which we did. I updated the README and main.py to call the GUI, which can later be expanded to call the audio/video as well. I added items to the .gitignore. I also submitted new additions to the code so that when a user loads a show, attributes get passed to the audio listener and to the video player. I made plans for the demo on Tuesday and created tasks that would get us ready for the demo. 
