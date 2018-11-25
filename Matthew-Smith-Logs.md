@@ -1,3 +1,10 @@
+## 25 November (19 Nov - 25 Nov)
+* did not work on project, got much needed break during holiday
+
+## 18 November (12 Nov - 18 Nov)
+* Met with project manager to review project progress
+* defined proof of concept
+
 ## 11 November (5 Nov - 11 Nov)
 * met with team to firm up coding plans, define proof of concept
 * helped restructure github code to reflect project architecture
