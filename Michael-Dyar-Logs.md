@@ -1,4 +1,4 @@
-#November 24-25
+# November 24-25
 We didn't do very much this week with it being thanksgiving break. Kept in contact and took care of little things
 # November 17-18
 We met up with Vidal to check on the progress of our app. We also have worked more and improving our app and adding more too it through git hub.  I have also been looking more into better video playback options. 
