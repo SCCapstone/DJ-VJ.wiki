@@ -1,11 +1,34 @@
-# 8 October 2018 (8th Oct - 14th October)
+# 25 November 2018 (19 Nov - 25 Nov)
+* Ate a lot of turkey
+
+# 18 November 2018 (12 Nov - 18 Nov)
+* Developed a more concrete proof of concept with group
+
+# 11 November 2018 (5 Nov - 11 Nov)
+* Restructuring and defining project architecture
+* Assigned pull requests to group members
+
+# 4 November 2018 (29 Oct - 4 Nov)
+* Met with team to track project progress
+* Develop a plan to move forward
+
+# 28 October 2018 (22 Oct - 28 Oct)
+* Established a precedent for merging work to the master 
+* General Github practice 
+
+# 21 October 2018 (15 Oct - 21 Oct)
+* Researched architecture types
+* Watched architecture lectures
+* Developed architecture for audio input and output
+
+# 8 October 2018 (8th Oct - 14th Oct)
 * Researched python using tkinter and django
 * Used django to create a simple polling application
 * Used python and tkinter to create a sound recording program for m3
 * Link to m3 repo: [SoundSave](https://github.com/SCCapstone/m3-jcm5) 
 
-# 1 October 2018 (1st Oct - 7th October)
-* TBD
+# 1 October 2018 (1st Oct - 7th Oct)
+* Met with team to formulate a plan and assign project roles
 
 # 24 September 2018 (24th Sept - 30th Sept)
 * Created digital draft of splash screen
