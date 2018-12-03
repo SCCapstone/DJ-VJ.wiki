@@ -1,3 +1,10 @@
+# 25 November 2018 (26 Nov - 2 Dec)
+* Researched alternatives to threading
+* Began working on asynchronous alternative
+* Began researching utilizing semaphores
+* Created a video player alternative that uses tkinter and imageio instead of openCv
+* Closed issues 54 and 55, rotating and properly scaling output
+
 # 25 November 2018 (19 Nov - 25 Nov)
 * Ate a lot of turkey
 
