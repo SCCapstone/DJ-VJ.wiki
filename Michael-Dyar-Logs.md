@@ -1,3 +1,5 @@
+# December 1-2
+We met and worked more towards combining our code to get a working demo.  Me and Omari worked more on combining our two methods to so that it would play different videos when it heard certain pitches.  
 # November 24-25
 We didn't do very much this week with it being thanksgiving break. Kept in contact and took care of little things
 # November 17-18
