@@ -1,3 +1,10 @@
+## 2 Dec (26 Nov - 2 Dec)
+* met with team on Tuesday to evaluate progress and set deadlines on code that had not yet been completed
+* met with team on Friday to evaluate progress on code with deadline
+* worked with team on Friday on integrating code into other components of project and testing
+* assigned tasks to be completed by team by Monday
+* I added multithreading capabilities to project
+
 ## 25 November (19 Nov - 25 Nov)
 * did not work on project, got much needed break during holiday
 
