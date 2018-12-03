@@ -1,3 +1,11 @@
+### November 26th - December 2nd, 2018
+
+This week, we had two meetings, one on Tuesday to discuss what still needed to be done for our proof of concept presentation and to assign group members to work on those tasks, and one on Friday to see their progress and hopefully integrate it into the system. We discovered where our errors were, and figured out what still needed to be done. I volunteered to start fixing the video player code that was created this week, as it was throwing many errors.
+
+### November 19th - November 25th, 2018
+
+This week, I worked on figuring out what still needed to be done to reach our proof of concept.
+
 ### November 12th - November 18th, 2018
 
 This week, we demo-ed our project so far to Dr. Vidal to show him our progress towards reaching our proof of concept. I also help[ed another team-member edit code submitted in a pull request. 
