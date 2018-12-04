@@ -4,7 +4,7 @@ Demo:
 - can listen to pitch and change video
 - can create, save and load a program.
 
-For POC team will either provide a Pipfile and instructions or build a stand-alone binary using a [PyInstaller](https://www.pyinstaller.org/downloads.html) or similar.
+For POC team will either provide a Pipfile and instructions or build a stand-alone binary using [PyInstaller](https://www.pyinstaller.org/downloads.html) or similar.
 
 
 
