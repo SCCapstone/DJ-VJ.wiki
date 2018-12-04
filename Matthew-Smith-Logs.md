@@ -1,5 +1,5 @@
 ## 9 Dec (3 Dec - 9 Dec)
-* met with team to finish proof of concept
+* met with team to finish proof of concept on Monday
 
 ## 2 Dec (26 Nov - 2 Dec)
 * met with team on Tuesday to evaluate progress and set deadlines on code that had not yet been completed
