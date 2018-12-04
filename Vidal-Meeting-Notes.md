@@ -1,3 +1,13 @@
+### Dec 4, 2018
+
+Demo:
+- can listen to pitch and change video
+- can create, save and load a program.
+
+For POC team will either provide a Pipfile and instructions or build a stand-alone binary using a [PyInstaller](https://www.pyinstaller.org/downloads.html) or similar.
+
+
+
 ### Nov 13, 2018
 Did not attend:
 - Joseph Martin [@jcm5](https://github.com/jcm5)
