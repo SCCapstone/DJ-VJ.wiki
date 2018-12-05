@@ -1,5 +1,7 @@
 ## 9 Dec (3 Dec - 9 Dec)
-* met with team to finish proof of concept on Monday
+* met with team to finish proof of concept logic code on Monday
+* met with manager to present demo
+* researched and experimented with deployment (pipenv and pyinstaller)
 
 ## 2 Dec (26 Nov - 2 Dec)
 * met with team on Tuesday to evaluate progress and set deadlines on code that had not yet been completed
