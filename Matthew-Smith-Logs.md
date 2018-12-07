@@ -2,6 +2,9 @@
 * met with team to finish proof of concept logic code on Monday
 * met with manager to present demo
 * researched and experimented with deployment (pipenv and pyinstaller) see [issue](https://github.com/SCCapstone/DJ-VJ/issues/46)
+* created Pipfiles
+* tagged project for Proof of Concept release
+* presented proof of concept
 
 ## 2 Dec (26 Nov - 2 Dec)
 * met with team on Tuesday to evaluate progress and set deadlines on code that had not yet been completed
