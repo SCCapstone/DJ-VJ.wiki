@@ -1,3 +1,5 @@
+# December 8-9
+We met earlier in the week on Monday and me and Joseph fixed the bugs with the video playback where it was playing the video at the wrong angle.  We got our demo working and then tested it in a quiet room.  We then each got assigned slides in our presentation, filled them out, and then presented them during our demo presentation. We also at the end of the week filled out our peer evaluations forms
 # December 1-2
 We met and worked more towards combining our code to get a working demo.  Me and Omari worked more on combining our two methods to so that it would play different videos when it heard certain pitches.  
 # November 24-25
