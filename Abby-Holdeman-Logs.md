@@ -1,3 +1,7 @@
+### December 3rd - December 9th, 2018
+
+This week, I had to completely overhaul the video player code to get it to actually run for our meeting on Monday, when we had planned to finish our proof of concept. With the new video code and the threading implementations that Matt had finished, we were able to get the program to run and change videos based on the pitch it heard. I helped make finishing touches to the code, including getting the videos to play more smoothly and fixing some UI design issues. I tried to get py2exe and other executable creators to work but ran into many issues because of PortAudio, one of the programs we used to analyze audio. I created the powerpoint presentation for our presentation day and assigned people to the slides they should talk about.
+
 ### November 26th - December 2nd, 2018
 
 This week, we had two meetings, one on Tuesday to discuss what still needed to be done for our proof of concept presentation and to assign group members to work on those tasks, and one on Friday to see their progress and hopefully integrate it into the system. We discovered where our errors were, and figured out what still needed to be done. I volunteered to start fixing the video player code that was created this week, as it was throwing many errors.
