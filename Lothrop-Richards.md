@@ -23,7 +23,7 @@
 * Designed a UML (giving a brief description of it also)for the video effect aspect of the project
 
 ## October (22nd - 28th)
-* Updated imagetransition.py to change photos based off of uses input.
+* Updated imagetransition.py to change photos based off of user input.
 * Created personal branch to work on code before placing it within the master branch
 
 ## November (5th - 11th)
