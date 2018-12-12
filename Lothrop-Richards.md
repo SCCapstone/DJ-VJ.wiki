@@ -32,3 +32,12 @@
 
 ## November (12th - 18th)
 * Research 
+
+## November (19th - 25th)
+*
+
+##November (26th - Dec 2nd)
+* Attempt to implement threading to python code 
+
+December (2nd - 8th)
+* Assist in powerpoint presentation
