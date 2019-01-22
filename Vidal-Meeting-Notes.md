@@ -1,3 +1,17 @@
+### Jan 22, 2019
+
+Asked about installer. Add an Issue about greating .exe.
+
+Loooking into using cython.
+
+For next meeting:
+
+Testing: look into:
+- unittest
+- Do some research into behavioral testing library for python. ex tkinter testing library.
+- add Beta Release Issues 
+
+
 ### Dec 4, 2018
 
 Demo:
