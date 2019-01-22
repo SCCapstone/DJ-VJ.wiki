@@ -1,6 +1,6 @@
 ### Jan 22, 2019
 
-Asked about installer. Add an Issue about creating .exe.
+Asked about installer. Add an Issue about creating .exe to keep track of progress in getting it to work. The top-priority for this class is implementing the app, not building the distributable .exe. However, it would be a nice thing to have, most projects that get an "A" would have it.
 
 Looking into using cython.
 
