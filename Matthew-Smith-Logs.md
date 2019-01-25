@@ -3,6 +3,8 @@
 * met with team, talked through testing, beta release, assigned tasks
 * reviewed pull requests
 * researched testing
+* added basic tempo analysis capabilities, needs more testing
+* created issues
 
 ## 20 January 
 * read through 492 deadlines
