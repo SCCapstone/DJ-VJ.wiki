@@ -1,3 +1,13 @@
+## 27 January
+* met with professor, discussed upcoming deadlines, next steps
+* met with team, talked through testing, beta release, assigned tasks
+* reviewed pull requests
+* researched testing
+
+## 20 January 
+* read through 492 deadlines
+* researched cython
+
 ## 9 Dec (3 Dec - 9 Dec)
 * met with team to finish proof of concept logic code on Monday
 * met with manager to present demo
