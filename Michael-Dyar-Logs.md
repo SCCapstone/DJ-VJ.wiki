@@ -1,3 +1,5 @@
+# January 26-27
+We met with Vidal this week and went over where we needed to pick back up with our app.  We then met as a group after the meeting and assigned what testing each of us were gonna do.  I'm working on the unit testing for our app.
 # December 8-9
 We met earlier in the week on Monday and me and Joseph fixed the bugs with the video playback where it was playing the video at the wrong angle.  We got our demo working and then tested it in a quiet room.  We then each got assigned slides in our presentation, filled them out, and then presented them during our demo presentation. We also at the end of the week filled out our peer evaluations forms
 # December 1-2
