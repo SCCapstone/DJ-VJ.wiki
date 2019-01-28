@@ -1,3 +1,7 @@
+### January 21st - January 27th, 2019
+
+This week, we met with Vidal, and then had a team meeting to discuss upcoming deadlines, including testing and beta release. I created issues related to testing and some repo clean-up, and then created the milestones for all our upcoming deadlines. I also reviewed a pull request, and created a unit-test, which will most likely morph into a behavioral test. 
+
 ### December 3rd - December 9th, 2018
 
 This week, I had to completely overhaul the video player code to get it to actually run for our meeting on Monday, when we had planned to finish our proof of concept. With the new video code and the threading implementations that Matt had finished, we were able to get the program to run and change videos based on the pitch it heard. I helped make finishing touches to the code, including getting the videos to play more smoothly and fixing some UI design issues. I tried to get py2exe and other executable creators to work but ran into many issues because of PortAudio, one of the programs we used to analyze audio. I created the powerpoint presentation for our presentation day and assigned people to the slides they should talk about.
