@@ -1,3 +1,7 @@
+## 3 February
+* met with client to get feedback on Proof of Concept, desired features
+* created issues based on client feedback
+
 ## 27 January
 * met with professor, discussed upcoming deadlines, next steps
 * met with team, talked through testing, beta release, assigned tasks
