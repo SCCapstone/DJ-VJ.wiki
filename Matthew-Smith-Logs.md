@@ -1,6 +1,7 @@
 ## 3 February
 * met with client to get feedback on Proof of Concept, desired features
 * created issues based on client feedback
+* worked on program design / architecture, trying to figure out how to best structure classes and pass data to the different components, more easily add new features
 
 ## 27 January
 * met with professor, discussed upcoming deadlines, next steps
