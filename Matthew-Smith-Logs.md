@@ -1,10 +1,9 @@
 ## 3 February
 * met with client to get feedback on Proof of Concept, desired features
 * created issues based on client feedback
-* met with team to discuss progress on testing, delegated tasks
+* met with team to discuss progress on testing, discussed ideas, delegated tasks
 * attempted to connect with team members who didn't come to meeting 
 * worked on program design / architecture, trying to figure out how to best structure classes and pass data to the different components, more easily add new features
-* 
 
 ## 27 January
 * met with professor, discussed upcoming deadlines, next steps
