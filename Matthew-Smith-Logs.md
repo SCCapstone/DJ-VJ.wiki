@@ -4,6 +4,7 @@
 * met with team to discuss progress on testing, discussed ideas, delegated tasks
 * attempted to connect with team members who didn't come to meeting 
 * worked on program design / architecture, trying to figure out how to best structure classes and pass data to the different components, more easily add new features
+* started to code new coding structure. still need to get audio sending data to video. see [here](https://github.com/SCCapstone/DJ-VJ/tree/matt/tempo)
 
 ## 27 January
 * met with professor, discussed upcoming deadlines, next steps
