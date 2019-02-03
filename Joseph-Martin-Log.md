@@ -1,4 +1,14 @@
-# 25 November 2018 (26 Nov - 2 Dec)
+# 3 February 2019 (28 Jan - 3 Feb)
+*TODO
+
+# 27 January 2019 (21 Jan - 27 Jan)
+*TODO
+
+# 9 December 2018 (3 Dec - 9 Dec)
+*TODO
+
+
+# 2 December 2018 (26 Nov - 2 Dec)
 * Researched alternatives to threading
 * Began working on asynchronous alternative
 * Began researching utilizing semaphores
