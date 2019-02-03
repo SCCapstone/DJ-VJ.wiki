@@ -1,3 +1,7 @@
+### January 28st - February 3rd, 2019
+
+This week we met as a team and determined what we wanted to test for the testing milestone due on Sunday. I worked on automating tests for the behavioral test, but settled on just loading the main screen for our test. 
+
 ### January 21st - January 27th, 2019
 
 This week, we met with Vidal, and then had a team meeting to discuss upcoming deadlines, including testing and beta release. I created issues related to testing and some repo clean-up, and then created the milestones for all our upcoming deadlines. I also reviewed a pull request, and created a unit-test, which will most likely morph into a behavioral test. 
