@@ -1,11 +1,11 @@
 # 3 February 2019 (28 Jan - 3 Feb)
-*TODO
+* TODO
 
 # 27 January 2019 (21 Jan - 27 Jan)
-*TODO
+* TODO
 
 # 9 December 2018 (3 Dec - 9 Dec)
-*TODO
+* TODO
 
 
 # 2 December 2018 (26 Nov - 2 Dec)
