@@ -1,6 +1,6 @@
 ### January 28st - February 3rd, 2019
 
-This week we met as a team and determined what we wanted to test for the testing milestone due on Sunday. I worked on automating tests for the behavioral test, but settled on just loading the main screen for our test. 
+This week we met as a team and determined what we wanted to test for the testing milestone due on Sunday. I worked on automating tests for the behavioral test, but settled on just loading the main screen for our test. I also reviewed pull requests, and suggested changes to be made before they could be approved
 
 ### January 21st - January 27th, 2019
 
