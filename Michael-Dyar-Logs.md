@@ -1,3 +1,5 @@
+# February 2-3 
+We met as a group and helped figure out better ways to divy up work and planned more for the future of our app, as well as helped out each other if we needed it. In this week we wrapped up our testing code.
 # January 26-27
 We met with Vidal this week and went over where we needed to pick back up with our app.  We then met as a group after the meeting and assigned what testing each of us were gonna do.  I'm working on the unit testing for our app.
 # December 8-9
