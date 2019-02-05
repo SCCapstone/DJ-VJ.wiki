@@ -2,6 +2,8 @@
 
 Working on back button safety, re-design. Work on creating show GUI, attributes.
 
+Demo looks good. Good progress is being made. Keep the good work!
+
 For next meeting:
 - Talk about Beta Issues: @-mention me if you get them done earlier
 - demo
