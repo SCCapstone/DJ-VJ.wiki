@@ -1,3 +1,11 @@
+### Feb 5, 2019
+
+Working on back button safety, re-design. Work on creating show GUI, attributes.
+
+For next meeting:
+- Talk about Beta Issues: @-mention me if you get them done earlier
+- demo
+
 ### Jan 22, 2019
 
 Asked about installer. Add an Issue about creating .exe to keep track of progress in getting it to work. The top-priority for this class is implementing the app, not building the distributable .exe. However, it would be a nice thing to have, most projects that get an "A" would have it.
