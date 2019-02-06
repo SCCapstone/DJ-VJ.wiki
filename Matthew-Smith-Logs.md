@@ -1,6 +1,9 @@
 ## 10 February
 * recreated Pipfiles, created pull request
 * worked with pyinstaller, researched tkinter issues, created executable file - program runs but needs a new feature to work properly, see [#71](https://github.com/SCCapstone/DJ-VJ/issues/71)
+* finished refactoring code
+* added tempo, time, and volume features
+* updated unit tests
 
 ## 3 February
 * met with client to get feedback on Proof of Concept, desired features
