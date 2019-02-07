@@ -1,4 +1,8 @@
-### January 28st - February 3rd, 2019
+### February 4th - February 10th, 2019
+
+This week, we met with Vidal and showed him our progress so far. We met as a team and discussed what needed to be done for the Beta Release. I chose a GUI issue to complete by our next meeting, and assigned another team member a GUI issue to complete. I added the ability to specify what video should play when a parameter is met, and made changes to the way the parameters were passed to the main file so that they could more easily be split up and disseminated to the other files. I also reviewed/merged pull requests.
+
+### January 28th - February 3rd, 2019
 
 This week we met as a team and determined what we wanted to test for the testing milestone due on Sunday. I worked on automating tests for the behavioral test, but settled on just loading the main screen for our test. I also reviewed pull requests, and suggested changes to be made before they could be approved
 
