@@ -4,6 +4,7 @@
 * finished refactoring code
 * added tempo, time, and volume features
 * updated unit tests
+* reviewed pull request, gave feedback, merged when necessary
 
 ## 3 February
 * met with client to get feedback on Proof of Concept, desired features
