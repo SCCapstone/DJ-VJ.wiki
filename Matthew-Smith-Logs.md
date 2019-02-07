@@ -4,6 +4,8 @@
 * finished refactoring code
 * added tempo, time, and volume features
 * updated unit tests
+* met with professor to discuss progress
+* met with team to discuss goals for Beta Release, helped teammates think through ideas for issues they have been assigned
 * reviewed pull request, gave feedback, merged when necessary
 
 ## 3 February
