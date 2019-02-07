@@ -6,7 +6,7 @@
 * updated unit tests
 * met with professor to discuss progress
 * met with team to discuss goals for Beta Release, helped teammates think through ideas for issues they have been assigned
-* reviewed pull request, gave feedback, merged when necessary
+* reviewed pull requests, gave feedback, merged when necessary
 
 ## 3 February
 * met with client to get feedback on Proof of Concept, desired features
