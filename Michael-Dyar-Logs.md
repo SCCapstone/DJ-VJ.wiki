@@ -1,3 +1,5 @@
+# February 9-10 
+We met up during our weekly meeting and we came up with more things we each can individually work on. Omari brought his Rasberry Pi and we discussed how we were going to use that.  Then found other task that we could work on to improve our app. I'm working on code that will find the average pitch out of a certain number of pitches and return the average.
 # February 2-3 
 We met as a group and helped figure out better ways to divy up work and planned more for the future of our app, as well as helped out each other if we needed it. In this week we wrapped up our testing code.
 # January 26-27
