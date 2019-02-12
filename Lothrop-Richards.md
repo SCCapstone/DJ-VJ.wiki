@@ -41,3 +41,18 @@
 
 ## December (2nd - 8th)
 * Assist in powerpoint presentation
+
+## January (13th - 19th)
+*
+
+## January (20th - 26th)
+*
+
+## January (27th -2nd)
+* Research for Raspberry Pi
+
+## February (3rd - 9th)
+* Work on decision making algorithm for video
+
+## February (10th - 16th)
+* Work on decision making algorithm for video
