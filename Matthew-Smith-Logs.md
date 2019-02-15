@@ -1,8 +1,8 @@
 ## 17 February
 * met with team to discuss progress, address issues, talk through ideas, and set deadlines
-* created code shells and pseudo-code for interpreter, averager, and video_player
 * researched statistical analysis of data sets for identifying true average of data
 * updated audio code and how it updates curr_param_values
+* began implementing [chord analysis](https://github.com/adamstark/Chord-Detector-and-Chromagram) with cython, currently building, but having issues with python to c++ types
 
 ## 10 February
 * recreated Pipfiles, created pull request
