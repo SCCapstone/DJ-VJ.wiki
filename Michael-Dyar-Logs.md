@@ -1,3 +1,5 @@
+# February 16-17
+We had our normal weekly meeting where we assigned new issues to each other to work on.  I finished up my pitch averager class and unit test for it.
 # February 9-10 
 We met up during our weekly meeting and we came up with more things we each can individually work on. Omari brought his Rasberry Pi and we discussed how we were going to use that.  Then found other task that we could work on to improve our app. I'm working on code that will find the average pitch out of a certain number of pitches and return the average.
 # February 2-3 
