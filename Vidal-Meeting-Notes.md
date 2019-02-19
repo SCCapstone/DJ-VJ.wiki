@@ -1,3 +1,35 @@
+### Feb 19, 2019
+- Joseph Martin [@jcm5](https://github.com/jcm5)
+- Timothy Dyar [@TMike1996](https://github.com/TMike1996)
+
+
+Demo:
+- Update language to support playing videos: user can choose video from HD
+- can detect tempo,  working on recognizing chords
+- another way of editing the show-program
+- work on show-program interpreter
+
+
+Beta Features approved:
+
+[#116 Fixed PitchAveraging and UnitTest for Pitch Averaging](../issues/116)  
+[#111 create video identifier class](../issues/111)  
+[#102 create/update visual class to just a video player class](../issues/102)  
+[#87 create decision making function](../issues/87)  
+[#84 add ability to edit .djvj file](../issues/84)  
+[#83 create "sampling" or "average pitch/chord" class](../issues/83)  
+[#75 add chord analysis feature](../issues/75)  
+[#106 Abby/choose video](../issues/106)  
+[#105 Abby/choose video](../issues/105)  
+[#95 Added descriptive messages to back button](../issues/95)  
+[#82 add "show" class](../issues/82)  
+[#78 add ability to navigate to different screens within GUI](../issues/78)  
+[#74 refactor audio analysis code](../issues/74)  
+[#73 tempo analysis ](../issues/73)  
+[#39 Let users add videos to parameters](../issues/39)  
+
+
+
 ### Feb 5, 2019
 
 Working on back button safety, re-design. Work on creating show GUI, attributes.
