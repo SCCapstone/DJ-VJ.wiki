@@ -1,6 +1,7 @@
 ## 24 February
 * came up with solution for python to c++ type
 * cython code building, but currently not getting expected results from chromagram
+* reviewed several pull requests
 
 ## 17 February
 * met with team to discuss progress, address issues, talk through ideas, and set deadlines
