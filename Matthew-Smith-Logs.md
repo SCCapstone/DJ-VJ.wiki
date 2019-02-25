@@ -2,6 +2,8 @@
 * came up with solution for python to c++ type
 * cython code building, but currently not getting expected results from chromagram
 * reviewed several pull requests
+* researched running python on Windows
+* experimented with more open source chord analysis libraries. Haven't been able to get any to work. See [#75](https://github.com/SCCapstone/DJ-VJ/issues/75) for updates. 
 
 ## 17 February
 * met with team to discuss progress, address issues, talk through ideas, and set deadlines
