@@ -1,3 +1,5 @@
+# February 23-24
+We met with Vidal and showed him the progress we had all made with our individual assignments.  I fixed issues and errors with my averaging class to make it work right with our main code. Also worked on editing the video player class do make it more simple and work with the code Omari wrote.
 # February 16-17
 We had our normal weekly meeting where we assigned new issues to each other to work on.  I finished up my pitch averager class and unit test for it.
 # February 9-10 
