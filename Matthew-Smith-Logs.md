@@ -1,5 +1,6 @@
 ## 3 March
 * reviewed, tested, and gave feedback on pull request
+* met with team to check in on progress, answered questions as needed
 
 ## 24 February
 * came up with solution for python to c++ type
