@@ -1,3 +1,11 @@
+### February 18th - February 24th, 2019
+
+This week, we met with Vidal and I demoed the added GUI features that had been completed since the last time we met. I also began to work on fixing an async threading error that happens sometimes, and am having to do more research about possible fixes.
+
+### February 11th - February 17th, 2019
+
+This week, we had a team meeting and discussed what needed to be finished for the beta release and how to get those issues completed. I tried to refactor more of the GUI, but it became more trouble than it was worth.
+
 ### February 4th - February 10th, 2019
 
 This week, we met with Vidal and showed him our progress so far. We met as a team and discussed what needed to be done for the Beta Release. I chose a GUI issue to complete by our next meeting, and assigned another team member a GUI issue to complete. I added the ability to specify what video should play when a parameter is met, and made changes to the way the parameters were passed to the main file so that they could more easily be split up and disseminated to the other files. I made changes to the gui file to fix issues raised in PR #105, and began refactoring the gui file so that it was cleaner and more streamlined. I also reviewed/merged pull requests.
