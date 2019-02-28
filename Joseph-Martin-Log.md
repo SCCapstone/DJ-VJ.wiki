@@ -1,3 +1,15 @@
+# 3 March (25 Feb - 3 Mar)
+*Fixed edit screen functionality
+*Pull request to add edit screen to master
+# 24 February (18 Feb - 24 Feb)
+* Replaced buttons in edit screen with LostBox
+* Transition from full edit screen page to an edit screen ListBox popup
+# 17 February (11 Feb - 17 Feb)
+* Research different tkinter objects to find best method of editing shows
+* Attempted edit show using buttons
+# 10 February (4 Feb - 10 Feb)
+* TODO
+
 # 3 February 2019 (28 Jan - 3 Feb)
 * TODO
 
@@ -5,7 +17,8 @@
 * TODO
 
 # 9 December 2018 (3 Dec - 9 Dec)
-* TODO
+* Finalize proof of concept
+* Create presentation slides
 
 
 # 2 December 2018 (26 Nov - 2 Dec)
