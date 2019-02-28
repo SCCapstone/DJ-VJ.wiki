@@ -59,7 +59,7 @@
 
 ## February (17th - 23rd)
 * Implement decision making algorithm into main function 
-* Assist in debugging new video class
+* Assist in debugging new visual class
 
 ## February (24th - March 1st)
 * Updating decision making algorithm to handle more complex conditions
