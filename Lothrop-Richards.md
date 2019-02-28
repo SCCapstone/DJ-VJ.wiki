@@ -56,3 +56,11 @@
 
 ## February (10th - 16th)
 * Work on decision making algorithm for video
+
+## February (17th - 23rd)
+* Implement decision making algorithm into main function 
+* Assist in debugging new video class
+
+## February (24th - March 1st)
+* Updating decision making algorithm to handle more complex conditions
+* Research on pandas library
