@@ -3,6 +3,10 @@
 * met with team to check in on progress, answered questions as needed
 * got video playing features to work on Windows 10. PyAudio apparently has bugs on Windows 10 when using Python 3.7, but works with Python 3.6.8. Currently having issues installing aubio with Python 3.6.8.
 * got project working on Ubuntu 18.04 
+* created backup video_player if not completed by team
+* created backup interpreter if not completed by team
+* created test shows
+* experimented with creating show logic in order to figure out how to speed up interpreter
 
 ## 24 February
 * came up with solution for python to c++ type
