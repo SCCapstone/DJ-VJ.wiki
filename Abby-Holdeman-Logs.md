@@ -1,3 +1,7 @@
+### February 25th - March 3rd, 2019
+
+This week, I reviewed pull requests and helped team members debug their programs. I changed the way .djvj files were created so that they could handle spaces and special characters in file paths. I also added "Moments" to shows, so that users could group different parameters together to be evaluated at the same time.
+
 ### February 18th - February 24th, 2019
 
 This week, we met with Vidal and I demoed the added GUI features that had been completed since the last time we met. I also began to work on fixing an async threading error that happens sometimes, and am having to do more research about possible fixes.
