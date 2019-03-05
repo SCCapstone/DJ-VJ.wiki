@@ -2,7 +2,7 @@
 
 Group has talked. Everyone has assigned issue.
 
-Beta won't run
+Beta .app won't run on other computers. We will likely need to run it by running `python Main.py`
 
 RC1:
 
