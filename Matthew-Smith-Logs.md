@@ -7,6 +7,8 @@
 * created backup interpreter if not completed by team
 * created test shows
 * experimented with creating show logic in order to figure out how to speed up interpreter
+* created executable 
+* tagged repo for Beta Release
 
 ## 24 February
 * came up with solution for python to c++ type
