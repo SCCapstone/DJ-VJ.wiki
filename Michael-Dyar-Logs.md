@@ -1,3 +1,5 @@
+# March 2-3
+Finished making my video player class that made sure it played the most current video, along with a lot of different test for that class.  Edited the show.py class to work with the new visual.py class and Omari's interpreter. Now we are working and fixing bugs for the beta release to get it to work right. 
 # February 23-24
 We met with Vidal and showed him the progress we had all made with our individual assignments.  I fixed issues and errors with my averaging class to make it work right with our main code. Also worked on editing the video player class do make it more simple and work with the code Omari wrote.
 # February 16-17
