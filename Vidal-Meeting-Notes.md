@@ -16,7 +16,7 @@ Moments: if-then-rule
 User can give moments priority.
 
 TODO:
-- Add RCI Isses
+- Add RC1 Isses
 
 
 ### Feb 19, 2019
