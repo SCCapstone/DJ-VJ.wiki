@@ -1,3 +1,24 @@
+### Mar 5, 2019
+
+Group has talked. Everyone has assigned issue.
+
+Beta won't run
+
+RC1:
+
+The .djvj:
+primitives: if-then, and, or
+inputs: pitches, time, tempo, volume
+output: play video, 
+
+Moments: if-then-rule
+
+User can give moments priority.
+
+TODO:
+- Add RCI Isses
+
+
 ### Feb 19, 2019
 - Joseph Martin [@jcm5](https://github.com/jcm5)
 - Timothy Dyar [@TMike1996](https://github.com/TMike1996)
