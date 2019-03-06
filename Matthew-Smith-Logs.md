@@ -1,6 +1,9 @@
 ## 10 March
 * coordinated meeting times
 * created issues
+* met with professor to discuss goals for RC1
+* met with team to discuss new issues and create assignment to issues
+* reviewed pull requests
 
 ## 3 March
 * reviewed, tested, and gave feedback on pull request
