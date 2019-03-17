@@ -1,3 +1,6 @@
+## 17 March
+* spring break-ed
+
 ## 10 March
 * coordinated meeting times
 * created issues
