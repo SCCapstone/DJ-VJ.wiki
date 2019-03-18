@@ -1,3 +1,14 @@
+### March 18th - March 24th, 2019
+
+Consolidated duplicate issues, removed old branch, closed issues that have been completed.
+### March 11th - March 17th, 2019
+
+Spring break!
+
+### March 4th - March 10th, 2019
+
+Met with Vidal, demoed latest work, finally finished PR for "Moments" and merged into master. Worked on getting executable to work for Beta release, and tested group members' progress on that issue and other issues.
+
 ### February 25th - March 3rd, 2019
 
 This week, I reviewed pull requests and helped team members debug their programs. I changed the way .djvj files were created so that they could handle spaces and special characters in file paths. I also added "Moments" to shows, so that users could group different parameters together to be evaluated at the same time.
