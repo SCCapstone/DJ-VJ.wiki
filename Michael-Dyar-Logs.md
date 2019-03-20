@@ -1,3 +1,7 @@
+# March 16-17
+This was the week of spring break.  I did some research towards how I can fix the screen resolution issue. 
+# March 9-10
+We meet this week to discuss what issues we needed to fix from our beta release and what improvements we could make after releasing our beta release. I spent the week researching how to gracefully quit our program and close it so it didn't run forever until I got reassigned to doing research on fixing the screen size and the resolution of the videos that would play from the app.   
 # March 2-3
 Finished making my video player class that made sure it played the most current video, along with a lot of different test for that class.  Edited the show.py class to work with the new visual.py class and Omari's interpreter. Now we are working and fixing bugs for the beta release to get it to work right. 
 # February 23-24
