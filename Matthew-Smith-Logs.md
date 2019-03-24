@@ -1,5 +1,6 @@
 ## 24 March
 * met with team to check in on progress and assign tasks
+* checked in on teams progress throughout the week
 
 ## 17 March
 * spring break-ed
