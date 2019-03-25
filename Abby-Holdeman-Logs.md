@@ -1,6 +1,7 @@
 ### March 18th - March 24th, 2019
 
-Consolidated duplicate issues, removed old branch, closed issues that have been completed.
+Consolidated duplicate issues, removed old branch, closed issues that have been completed. Worked on stabilizing GUI so that it remains constant throughout platforms and operating systems.
+
 ### March 11th - March 17th, 2019
 
 Spring break!
