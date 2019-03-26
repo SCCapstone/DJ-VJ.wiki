@@ -2,6 +2,7 @@
 * met with professor to discuss progress
 * met with team to discussed progress
 * worked teammates on issues they were having
+* researched stopping threading solutions
 
 ## 24 March
 * met with team to check in on progress and assign tasks
