@@ -1,3 +1,5 @@
+# March 23-24
+I we met and I took an issue to try and fix a rotating bug that we got with the screen. And I fixed the screen resolution for the window in opencv
 # March 16-17
 This was the week of spring break.  I did some research towards how I can fix the screen resolution issue. 
 # March 9-10
