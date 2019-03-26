@@ -1,3 +1,12 @@
+### Mar 26, 2019
+
+Todo:
+- Move all open issues to RC1
+- @-mention me when RC1 issues are ready
+
+For next meeting:
+- demo
+
 ### Mar 5, 2019
 
 Group has talked. Everyone has assigned issue.
