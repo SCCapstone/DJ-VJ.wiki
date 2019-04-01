@@ -1,3 +1,6 @@
+### March 25th - March 31st, 2019
+
+Met with Vidal, discussed RC1 Milestone issues, touched base with other group members about work still left to be done, tinkered with tkinter.
 ### March 18th - March 24th, 2019
 
 Consolidated duplicate issues, removed old branch, closed issues that have been completed. Worked on stabilizing GUI so that it remains constant throughout platforms and operating systems.
