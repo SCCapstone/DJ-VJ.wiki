@@ -1,5 +1,7 @@
+# March 30-31
+I fixed both issues with the video not being full screen and horizontal videos being rotated the wrong way.  I discovered a problem where we may need to get stronger machines to play the videos we would want to play on the code. Or maybe optimize the code differently so the videos don't play with low FPS
 # March 23-24
-I we met and I took an issue to try and fix a rotating bug that we got with the screen. And I fixed the screen resolution for the window in opencv
+We met and I took an issue to try and fix a rotating bug that we got with the screen. And I fixed the screen resolution for the window in opencv
 # March 16-17
 This was the week of spring break.  I did some research towards how I can fix the screen resolution issue. 
 # March 9-10
