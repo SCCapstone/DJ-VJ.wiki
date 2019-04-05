@@ -1,4 +1,5 @@
 ## 7 April
+* updated audio volume calculation to use aubio's dB measurement function
 
 ## 31 March
 * met with professor to discuss progress
