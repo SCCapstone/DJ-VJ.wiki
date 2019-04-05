@@ -1,4 +1,5 @@
 ## 7 April
+* met with team to discuss issues, check in on progress, and set deadlines
 * updated audio volume calculation to use aubio's dB measurement function
 * improved kill signal responsiveness, restructured some code to reflect logic
 * added pyinstaller to pipfile, updated readme
