@@ -1,3 +1,5 @@
+# April 6-7
+I implemented my code for making the video full screen and fixing the rotation issue in Matt's video_player.  I also fixed some bugs that came up with implementing it in the video_player.
 # March 30-31
 I fixed both issues with the video not being full screen and horizontal videos being rotated the wrong way.  I discovered a problem where we may need to get stronger machines to play the videos we would want to play on the code. Or maybe optimize the code differently so the videos don't play with low FPS
 # March 23-24
