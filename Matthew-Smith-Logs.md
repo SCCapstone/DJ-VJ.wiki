@@ -4,6 +4,8 @@
 * improved kill signal responsiveness, restructured some code to reflect logic
 * added pyinstaller to pipfile, updated readme
 * figured out building assets into executables
+* improved video resizing to screen for full screen playback
+* fixed creating/destroying windows bug
 
 ## 31 March
 * met with professor to discuss progress
