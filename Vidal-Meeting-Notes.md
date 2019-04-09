@@ -1,3 +1,12 @@
+### Apr 9, 2019
+- Joseph Martin [@jcm5](https://github.com/jcm5)
+- Timothy Dyar [@TMike1996](https://github.com/TMike1996)
+- Lothrop Richards [@LothropRO](https://github.com/LothropRO)
+
+Work first on fixing major bugs, or bugs reported. Then try to add more features around editing of existing djvj programs.
+
+
+
 ### Mar 26, 2019
 
 Todo:
