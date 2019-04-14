@@ -1,3 +1,7 @@
+## 14 April
+* met with professor to discuss issues post RC1, Quality Assurance Milestone
+* got Quality Assurance Milestone project working
+
 ## 7 April
 * met with team to discuss issues, check in on progress, and set deadlines
 * updated audio volume calculation to use aubio's dB measurement function
