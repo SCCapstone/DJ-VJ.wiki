@@ -1,3 +1,7 @@
+### April 8th - April 14th, 2019
+
+This week, we met with Vidal and discussed upcoming milestones after the RC1 deadline. I also met with a team member to help work on debugging his code. In addition, I worked on finding bugs for the Slicer team and wrote a quick user guide for the other team doing QA for our project.
+
 ### March 25th - March 31st, 2019
 
 Met with Vidal, discussed RC1 Milestone issues, touched base with other group members about work still left to be done, tinkered with tkinter.
