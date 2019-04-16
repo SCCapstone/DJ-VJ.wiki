@@ -1,3 +1,5 @@
+# April 13-14
+I went through and fixed the x button that was causing a bunch of errors and bugs for everyone testing our app.  It closed issue 160 and 169.  Have currently since then been trying to fix the other issue where the app will throw a threading error and not play the video
 # April 6-7
 I implemented my code for making the video full screen and fixing the rotation issue in Matt's video_player.  I also fixed some bugs that came up with implementing it in the video_player.
 # March 30-31
