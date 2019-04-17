@@ -1,3 +1,7 @@
+## 21 April
+* reviewed and merged pull requests
+* found bugs for QA milestone
+
 ## 14 April
 * met with professor to discuss issues post RC1, Quality Assurance Milestone
 * got Quality Assurance Milestone project working
