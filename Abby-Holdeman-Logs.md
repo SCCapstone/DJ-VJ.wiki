@@ -1,3 +1,7 @@
+### April 15th - April 21st, 2019
+
+This week I found more bugs for the Slicer team, helped a teammate with his issues, reviewed and merged a pull request, and assigned myself to 3 of the bugs in our issue list and created a pull request for their fixes.
+
 ### April 8th - April 14th, 2019
 
 This week, we met with Vidal and discussed upcoming milestones after the RC1 deadline. I also met with a team member to help work on debugging his code. In addition, I worked on finding bugs for the Slicer team and wrote a quick user guide for the other team doing QA for our project.
