@@ -61,6 +61,32 @@
 * Implement decision making algorithm into main function 
 * Assist in debugging new visual class
 
-## February (24th - March 1st)
+## February (24th - March 2nd)
 * Updating decision making algorithm to handle more complex conditions
 * Research on pandas library
+
+## March (3rd - 9th)
+* Work on decision making algorithm 
+
+## March (10th - 16th)
+* Debugged decision making algorithm 
+
+## March (17th - 23rd)
+* Tested button pushing logic before transferring to main code
+* Transfer button pushing logic to main project 
+
+## March (24th  - 30th)
+* Debugged button pushing logic 
+* Implemented pause program functionality to master branch
+* Implemented quit program functionality to master branch 
+
+## March (31st - April 6th)
+* Tested error checking logic before transferring to main code 
+
+## April (7th - 13th)
+* Transfer user error checking logic to main project
+* Debugged error checking logic   
+
+## April (14th - 20th)
+* Debugged error checking logic 
+* Implemented user error check to master branch
