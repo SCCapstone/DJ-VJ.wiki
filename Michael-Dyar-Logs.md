@@ -1,3 +1,5 @@
+# April 20-21
+This past week I spent going through the slicer teams app and trying to find bugs that their app may have, and found a few bugs with their code.  I also spent time working on trying to fix issue 171 but have gotten kinda stuck on what is actually causing the problem to occur. 
 # April 13-14
 I went through and fixed the x button that was causing a bunch of errors and bugs for everyone testing our app.  It closed issue 160 and 169.  Have currently since then been trying to fix the other issue where the app will throw a threading error and not play the video
 # April 6-7
