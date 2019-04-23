@@ -1,3 +1,9 @@
+### Apr 23, 2019
+- Joseph Martin [@jcm5](https://github.com/jcm5)
+- Abby Holdeman [@aholdeman](https://github.com/aholdeman)
+
+Working on closing remaining open Issues.
+
 ### Apr 9, 2019
 - Joseph Martin [@jcm5](https://github.com/jcm5)
 - Timothy Dyar [@TMike1996](https://github.com/TMike1996)
