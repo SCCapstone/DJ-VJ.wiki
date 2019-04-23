@@ -1,3 +1,7 @@
+## 28 April
+* fixed video not playing bug
+* fixed video looping bug
+
 ## 21 April
 * reviewed and merged pull requests
 * found bugs for QA milestone
