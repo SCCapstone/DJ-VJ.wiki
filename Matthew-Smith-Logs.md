@@ -1,6 +1,8 @@
 ## 28 April
 * fixed video not playing bug
 * fixed video looping bug
+* updated pitch measurement
+* reviewed pull requests
 
 ## 21 April
 * reviewed and merged pull requests
