@@ -4,6 +4,7 @@
 * updated pitch measurement
 * reviewed pull requests
 * create music, videos, and djvj files for demo
+* recorded demo, added to webpage
 
 ## 21 April
 * reviewed and merged pull requests
