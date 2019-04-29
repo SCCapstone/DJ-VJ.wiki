@@ -1,3 +1,8 @@
+## 29 April
+* reviewed PRs
+* created unit tests
+* prepared for presentation
+
 ## 28 April
 * fixed video not playing bug
 * fixed video looping bug
