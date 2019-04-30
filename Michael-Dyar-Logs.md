@@ -1,3 +1,5 @@
+# April 27-28
+This past week we fixed more bugs, made our website for our app, and got our presentation ready. I wrote the about us part of our website. I also fixed one of our old unit test that was being buggy for us.
 # April 20-21
 This past week I spent going through the slicer teams app and trying to find bugs that their app may have, and found a few bugs with their code.  I also spent time working on trying to fix issue 171 but have gotten kinda stuck on what is actually causing the problem to occur. 
 # April 13-14
