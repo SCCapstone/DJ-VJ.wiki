@@ -1,3 +1,11 @@
+### April 29th - END 
+
+Squashed 3 more bugs, created the presentation for our demo, helped clean up repo for final release.
+
+### April 22nd - April 28th, 2019
+
+This week I squashed SO many bugs with a GREAT pull request, helped triage the remaining bugs and issues, and helped another teammate with his feature. Also created and designed the website for the project.
+
 ### April 15th - April 21st, 2019
 
 This week I found more bugs for the Slicer team, helped a teammate with his issues, reviewed and merged a pull request, and assigned myself to 3 of the bugs in our issue list and created a pull request for their fixes.
