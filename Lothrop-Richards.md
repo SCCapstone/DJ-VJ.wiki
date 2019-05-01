@@ -90,3 +90,10 @@
 ## April (14th - 20th)
 * Debugged error checking logic 
 * Implemented user error check to master branch
+
+## April (21st - 27th)
+* Worked on possible unit cases
+* Debugged error checking logic
+
+## April (28th - May 4th)
+* Demo Project
