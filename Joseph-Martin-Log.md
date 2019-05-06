@@ -1,11 +1,46 @@
+# April 29th - END
+* Demo presentation
+* Finally got editor to be functional, albeit late ): 
+
+# April 22nd - April 28th, 2019
+* Prepared project demo and website, practiced for presentation
+* Had success in the method to solve editor problems
+* Updated existing functions of editor with new method, added more functionality to gui editor tool
+
+# April 15th - April 21st, 2019
+* Got to tool around with another teams project, Slicer
+* Helped the the Slicer team find bugs and possible improvements in their RC1 release
+* Fell into a deep rabbit hole of nested loops and dictionaries
+* Continued to research ways to solve editor problem
+* Took working ideas from editor and rewrote them in a more organized and less redundant fashion
+
+# April 8th - April 14th, 2019
+* Team met with Vidal and discussed upcoming milestones 
+* Devised a way to construct a working editor
+* Began in depth research of dictionaries and lists to find a way to securely alter data but maintain its structure
+* Began attempt to store data in a conglomerate of key value pairs
+
+# March 25th - March 31st, 2019
+* Met with team to discuss current progress and next steps
+* Scrapped most of the original editor to try a different method
+* Began heavier research of tkinter to better understand where editor problems were stemming from
+
+# March 18th - March 24th, 2019
+* Realized that I did not in fact fix edit screen functionality
+* Began researching different ways to fix the problem
+
+# March 11th - March 17th, 2019
+* Spring break`
+
 # 3 March (25 Feb - 3 Mar)
-* Fixed edit screen functionality
+* Fixed edit screen functionality 
 * Pull request to add edit screen to master
 * Closed issues 84, 112 
 
 # 24 February (18 Feb - 24 Feb)
-* Replaced buttons in edit screen with LostBox
+* Replaced buttons in edit screen with ListBox
 * Transition from full edit screen page to an edit screen ListBox popup
+
 # 17 February (11 Feb - 17 Feb)
 * Research different tkinter objects to find best method of editing shows
 * Attempted edit show using buttons
